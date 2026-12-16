@@ -1041,15 +1041,23 @@ align="center">
     <br>
         <img 
         src="Solving_Leet_Code_Prerequisites.PNG" 
-        alt="First we need know" 
-        style="width:590px;height:110px;"
+        alt="Algorithms part one caption!" 
+        style="width:390px;height:110px;"
         />
     <br>
 </p>
 
 </details>
 
-# Algorithms, Part 01.
+<p 
+align="center">
+    <img
+    id="Performance_Optimization" 
+    src="Algorithms_Part_One_Caption.png"
+    style="width: 1000px; height: 120px"
+    />
+</p>
+
 
 <p 
 align="center">
@@ -1060,7 +1068,7 @@ align="center">
     />
 </p>
 
-All course material from *Algorithms, Part I* by **Add**.
+All course material from *Algorithms, Part I* by **Kevin Wayne** and **Robert Sedgewick**.
 
 > Add here some story. 🐟 <br><br>
 > ~ *DevelopersCradle*
@@ -1069,11 +1077,12 @@ Contains my own with my own visual notes ✍️ with some course material to enf
 
 This repository is made with [![IntelliJ IDEA](https://img.shields.io/badge/IntelliJIDEA-000000.svg?logo=intellij-idea&logoColor=white)](#) with [![Eclipse](https://img.shields.io/badge/Eclipse-FE7A16.svg?logo=Eclipse&logoColor=white)](#) hotkeys, therefore it will include configuration files which are related to this IDE this approach will be favored for now. ⚙️
 
-<!-- [Course at MIT OpenCourseWare](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/).
 
-[Video playlist](https://www.youtube.com/playlist?list=PLe8LZCtW06l8z1RmbNIGA2Jg_ULeXyw46).
- -->
+[Coursera course](https://www.coursera.org/learn/algorithms-part1/).
 
+Instructor [Kevin Wayne](https://www.coursera.org/instructor/~250165).
+
+Instructor [Robert Sedgewick](https://www.coursera.org/instructor/~246867).
 
 If the content sparked :fire: your interest, please consider buying the course and start learning :book:.
 
@@ -1091,12 +1100,12 @@ align="center">
         style="width:500px;height:590px;"
         id="Modern_Java_Multithreading_In_Java_Using_Virtual_Threads_Certificate?trk=public_profile_see-credential"
     />
-    <img 
+    <!-- <img 
         src="#" 
         alt="Modern java multithreading in java using virtual threads certificate!" 
         width="600"
         id="Modern_Java_Multithreading_In_Java_Using_Virtual_Threads_Certificate?trk=public_profile_see-credential" 
-    />
+    /> -->
 </p>
 
 
@@ -1108,16 +1117,65 @@ align="center">
 
 #### Additional stuff.
 
-- [ ] Don't get stuck of the proofs.
+- [ ] Add here.
+- [ ] Add here.
+- [ ] Add here.
 
-- [ ] **Algorithms, 4th Edition** Online [Book](https://algs4.cs.princeton.edu/home/).
-    - [ ] Chapter 1:
-    - [ ] Chapter 2: 
-    - [ ] Chapter 3: 
-    - [ ] Chapter 4: 
-    - [ ] Chapter 5: 
-    - [ ] Chapter 6:
+<details>
 
+<summary
+id="Algorithms_Fourth_Edition_Progress?trk=public_profile_see-credential"
+open="true"
+alt="Algorithms fourth edition reading progression!"
+>
+<b> 📚 Course Book - Algorithms – 4th Edition! 📚</b>
+</summary>
+
+<br>
+
+<p align="center">
+    <img
+    src="Book_Algorithms.gif"
+    alt="Algorithms, 4th Edition book opening!"
+    width="200"
+    />
+</p>
+
+<p align="center">
+    📚 <b>Robert Sedgewick | Kevin Wayne</b> 📚
+    <br>
+    <a href="https://algs4.cs.princeton.edu/home/">
+    Algorithms, 4th Edition – Online Book
+    </a>
+</p>
+
+### 📖 Reading Progress.
+
+1. **Chapter 1 – Fundamentals**
+   - [ ] Reading
+   - [ ] Exercises
+
+2. **Chapter 2 – Sorting**
+   - [ ] Reading
+   - [ ] Exercises
+
+3. **Chapter 3 – Searching**
+   - [ ] Reading
+   - [ ] Exercises
+
+4. **Chapter 4 – Graphs**
+   - [ ] Reading
+   - [ ] Exercises
+
+5. **Chapter 5 – Strings**
+   - [ ] Reading
+   - [ ] Exercises
+
+6. **Chapter 6 – Context**
+   - [ ] Reading
+   - [ ] Exercises
+
+</details>
 
 #### The Quizzes and Labs.
 
