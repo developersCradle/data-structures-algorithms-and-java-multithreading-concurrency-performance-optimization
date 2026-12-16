@@ -1,15 +1,14 @@
-
-## Section 1 - Introduction.
+# Section 01 - Introduction. ✅
 
 Introduction.
 
 # What I learned.
 
-# Course Introduction and Updates by Tim Buchalka.
+# Course Introduction and Updates by Tim Buchalka. ✅
 
 - [Check](https://www.udemy.com/course/data-structures-and-algorithms-deep-dive-using-java/learn/lecture/8435742#announcements).
 
-# Data Structures and Algorithms: Course Overview.
+# Data Structures and Algorithms: Course Overview. ✅
 
 <img src="definationWhatWillBeDoing.PNG" alt="types" width="300"/>
 
@@ -39,23 +38,23 @@ Introduction.
 
 - These are needed to be watched in order!
 
-# IntelliJ Ultimate Edition: 6-Month Free Trial Instructions.  
+# IntelliJ Ultimate Edition: 6-Month Free Trial Instructions. ✅
 
 - The instructions for the installing the IntelliJ. ✅
 
-# JDK 8 Installation Guide for Windows Users.  
+# JDK 8 Installation Guide for Windows Users. ✅
 
 - ✅.
 
-# JDK 8 Installation Guide for macOS Users.  
+# JDK 8 Installation Guide for macOS Users. ✅ 
 
 - ✅.
 
-# JDK 8 Installation Guide for Linux (Ubuntu). 
+# JDK 8 Installation Guide for Linux (Ubuntu). ✅ 
 
 - ✅.
 
-# IntelliJ IDEA Installation Guide for Windows.  
+# IntelliJ IDEA Installation Guide for Windows. ✅
 
 <img src="editorSettings.PNG" alt="types" width="300"/>
 

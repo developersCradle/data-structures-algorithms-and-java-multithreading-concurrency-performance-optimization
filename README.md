@@ -1,5 +1,3 @@
-
-
 <!-- TODO teeh enterin painalluksent, kts ala -->
 
 <!-- 
@@ -9,7 +7,7 @@ We are using following structure:
 <p 
 align="center">
     <img
-     src="Jackson_Quick_Start_JSON_Serialization_With_Java_Made_Easy_Caption.png"
+    src="Jackson_Quick_Start_JSON_Serialization_With_Java_Made_Easy_Caption.png"
     alt="Jackson quick start json serialization with java made easy caption!"
     style="width:1600px;height:120px;"
     />
@@ -109,6 +107,7 @@ align="center">
 
 All course material from *Java Multithreading, Concurrency & Performance Optimization* by **Michael Pogrebinsky** and **Top Developer Academy LLC**.
 
+
 > While working in the 🏛️**Nordea**🏛️, we were working with an old legacy system that was making **two concurrent** calls to a shared resource, causing inconsistent results that only appeared sometimes. The issue was subtle and difficult to reproduce, making it even harder to diagnose. What made it even harder was not runnable on our local environment! 🐟 
 >
 > A recent course I had taken on *Java Multithreading Concurrency And Performance Optimization* proved invaluable. It helped me identify the race condition and apply the `synchronized` keyword correctly to control access to the critical section. With proper thread coordination in place, the system stabilized without requiring a major rewrite of the legacy code. 🐟 <br><br>
@@ -131,7 +130,7 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 
 <p 
 id="Logo_Combination" 
-align="center">
+align="center"/>
     <img 
     src="I_Have_Same_Smile_Finish.gif" 
     alt="course intros" 
@@ -329,14 +328,15 @@ id="Cleaning_Images_Links" open="true"> <b>Cleaning the images with the link and
         * [Some here](#).
 
 <p 
-align="center">
-    <img src="Multithreading_Comma_Parallel_And_Asynchronous_Coding_In_Modern_Java_Caption.png" 
+align="center"/>
+    <img 
+    src="Multithreading_Comma_Parallel_And_Asynchronous_Coding_In_Modern_Java_Caption.png" 
     alt="Multithreading, Pparallel and asynchronous coding in modern java caption!" style="width:990px;height:110px;"
     />
 </p>
 
 <p 
-align="center">
+align="center"/>
     <img src="Multithreading_Comma_Parallel_And_Asynchronous_Coding_In_Modern_Java_Description.PNG"
     alt="Multithreading, parallel and asynchronous coding in modern java description!" 
     style="width:690px"
@@ -508,11 +508,9 @@ align="center">
 #### Additional stuff.
 
 - Original [Repo](https://github.com/dilipsundarraj1/modern-java-concurrency/tree/main?tab=readme-ov-file)!
-- Change finish the `Pinned Virtual Threads`. 
+- [ ] Change finish the `Pinned Virtual Threads`. 
 
-<br>
-
-- Read thought `ab` – [ApacheBench](https://httpd.apache.org/docs/2.4/programs/ab.html) tool! ✅
+- [ ] Read thought `ab` – [ApacheBench](https://httpd.apache.org/docs/2.4/programs/ab.html) tool! ✅
 
 #### The Quizzes and Labs.
 
@@ -811,18 +809,20 @@ align="center">
         * [Some here](#).
 
 <p 
-align="center">
+align="center"/>
     <img 
-     id="Data_Structures_And_Algorithms_Deep_Dive_Using_Java_Caption" src="Data_Structures_And_Algorithms_Deep_Dive_Using_Java_Caption.png" 
-    style="width:1200px;height:130px;"
+        src="Data_Structures_And_Algorithms_Deep_Dive_Using_Java_Caption.png" 
+        id="Data_Structures_And_Algorithms_Deep_Dive_Using_Java_Caption" 
+        style="width:1200px;height:130px;"
     />
 </p>
 
 <p 
-align="center">
+align="center"/>
     <img 
-    id="Data_Structures_And_Algorithms_Deep_Dive_Using_Java_Description" src="Data_Structures_And_Algorithms_Deep_Dive_Using_Java_Description.png"
-    style="width:600px;height:210px;"
+        src="Data_Structures_And_Algorithms_Deep_Dive_Using_Java_Description.png"
+        id="Data_Structures_And_Algorithms_Deep_Dive_Using_Java_Description" 
+        style="width:600px;height:210px;"
     />
 </p>
 
@@ -1025,6 +1025,7 @@ align="center">
 </p>
 
 > [!IMPORTANT]  
+>
 > ⚠️ Comfortable requirements, one can open text editor and write data structure like **Linked List**. ⚠️
 >
 
@@ -1047,6 +1048,84 @@ align="center">
 </p>
 
 </details>
+
+# Algorithms, Part 01.
+
+<p 
+align="center">
+    <img 
+    src="Algorithms_Part_01_Description.PNG" 
+    alt="Algorithms part 01 description!" 
+    style="width:690px" 
+    />
+</p>
+
+All course material from *Algorithms, Part I* by **Add**.
+
+> Add here some story. 🐟 <br><br>
+> ~ *DevelopersCradle*
+
+Contains my own with my own visual notes ✍️ with some course material to enforce learning experience.
+
+This repository is made with [![IntelliJ IDEA](https://img.shields.io/badge/IntelliJIDEA-000000.svg?logo=intellij-idea&logoColor=white)](#) with [![Eclipse](https://img.shields.io/badge/Eclipse-FE7A16.svg?logo=Eclipse&logoColor=white)](#) hotkeys, therefore it will include configuration files which are related to this IDE this approach will be favored for now. ⚙️
+
+<!-- [Course at MIT OpenCourseWare](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/).
+
+[Video playlist](https://www.youtube.com/playlist?list=PLe8LZCtW06l8z1RmbNIGA2Jg_ULeXyw46).
+ -->
+
+
+If the content sparked :fire: your interest, please consider buying the course and start learning :book:.
+
+<!-- 
+Linkedin puts this shit front, when clicking from private mode x(. Need to put this to make jump working every case
+?trk=public_profile_see-credential 
+-->
+
+<p 
+id="Logo_Combination" 
+align="center">
+    <img 
+        src="Algorithms_Shines_In_Halls_Of_Nordea.png" 
+        alt="Algorithms shines in halls of nordea!" 
+        style="width:500px;height:590px;"
+        id="Modern_Java_Multithreading_In_Java_Using_Virtual_Threads_Certificate?trk=public_profile_see-credential"
+    />
+    <img 
+        src="#" 
+        alt="Modern java multithreading in java using virtual threads certificate!" 
+        width="600"
+        id="Modern_Java_Multithreading_In_Java_Using_Virtual_Threads_Certificate?trk=public_profile_see-credential" 
+    />
+</p>
+
+
+**Note: The material provided in this repository is only for helping those who may get stuck at any point of time in the course. It is very advised that no one should just copy the solutions(violation of Honor Code) presented here.**
+
+#### Progress/Curriculum.
+
+- [ ] [Section 01](#) - Add here.
+
+#### Additional stuff.
+
+- [ ] Don't get stuck of the proofs.
+
+- [ ] **Algorithms, 4th Edition** Online [Book](https://algs4.cs.princeton.edu/home/).
+    - [ ] Chapter 1:
+    - [ ] Chapter 2: 
+    - [ ] Chapter 3: 
+    - [ ] Chapter 4: 
+    - [ ] Chapter 5: 
+    - [ ] Chapter 6:
+
+
+#### The Quizzes and Labs.
+
+* **Section 02**:
+    * *Quiz*:
+        * [Quiz 01: xxxx](#).
+    * *Practice programming assignment*:
+        * [Practice programming assignment 01: Hello, World](#).
 
 <p 
 align="center">

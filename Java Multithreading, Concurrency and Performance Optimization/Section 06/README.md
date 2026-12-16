@@ -692,12 +692,12 @@ public class Main {
     - So naturally **getter** and **setter** are also!
 
 > [!NOTE]  
-> 📝Remember!📝
+> 📝 Remember! 📝
 > ✅ `int` → primitive
 > ❌ `int []` → object/reference type
 
 > [!WARNING]
-> `long` and `double` are exception to the rules!
+> 🛑 `long` and `double` are exception to the rules! 🛑
 
 <div align="center">
     <img src="Atomic_Operations_Primitives.PNG" width="600" alt="Threads multithreading."/>

@@ -4,7 +4,7 @@
 
 # Sorting Section Checklist
 
-# Introduction to Sorting Algorithms  
+# Introduction to Sorting Algorithms.
 # Bubble Sort Explained: Theory and In-Place Sorting  
 # Bubble Sort Implementation in Java: Step-by-Step Guide  
 # Stable vs. Unstable Sorting Algorithms Explained  
