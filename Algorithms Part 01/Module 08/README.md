@@ -3,3 +3,6 @@
 Priority Queues.
 
 # What I learned.
+
+
+todo 8 ja eteenpäin

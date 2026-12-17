@@ -1050,7 +1050,7 @@ align="center">
 
 > [!IMPORTANT]  
 >
-> ⚠️ Comfortable requirements, one can open text editor and write data structure like **Linked List**. ⚠️
+> ❗ Comfortable requirements, one can open text editor and write data structure like **Linked List**. ❗
 >
 
 <details>
@@ -1117,19 +1117,19 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 
 <p 
 id="Logo_Combination" 
-align="center">
+align="center"/>
     <img 
-        src="Algorithms_Shines_In_Halls_Of_Nordea.png" 
+        src="Algorithms_Shines_In_Halls_Of_Nordea.gif" 
         alt="Algorithms shines in halls of nordea!" 
-        style="width:500px;height:590px;"
+        style="width:450px;height:500px;"
         id="Modern_Java_Multithreading_In_Java_Using_Virtual_Threads_Certificate?trk=public_profile_see-credential"
     />
-    <!-- <img 
-        src="#" 
+    <img 
+        src="Dummy_Cert.png" 
         alt="Modern java multithreading in java using virtual threads certificate!" 
         width="600"
         id="Modern_Java_Multithreading_In_Java_Using_Virtual_Threads_Certificate?trk=public_profile_see-credential" 
-    /> -->
+    /> 
 </p>
 
 
@@ -1137,19 +1137,19 @@ align="center">
 
 #### Progress/Curriculum.
 
-- [x] [Module 01](#) - Course Introduction. ✅
-- [ ] [Module 02](#) - Union-Find.
-- [ ] [Module 03](#) - Analysis of Algorithms.
-- [ ] [Module 04](#) - Stacks and Queues.
-- [ ] [Module 05](#) - Elementary Sorts.
-- [ ] [Module 06](#) - Mergesort.
-- [ ] [Module 07](#) - Quicksort.
-- [ ] [Module 08](#) - Priority Queues.
-- [ ] [Module 09](#) - Elementary Symbol Tables.
-- [ ] [Module 10](#) - Balanced Search Trees.
-- [ ] [Module 11](#) - Geometric Applications of BSTs.
-- [ ] [Module 12](#) - Hash Tables.
-- [ ] [Module 13](#) - Symbol Table Applications.
+- [x] [Module 01](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/tree/main/Algorithms%20Part%2001/Module%2001#module-01-course-introduction-) - Course Introduction. ✅
+- [ ] [Module 02](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/tree/main/Algorithms%20Part%2001/Module%2002#module-02-unionfind-) - Union-Find.
+- [ ] [Module 03](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/tree/main/Algorithms%20Part%2001/Module%2003#module-03-analysis-of-algorithms-) - Analysis of Algorithms.
+- [ ] [Module 04](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/tree/main/Algorithms%20Part%2001/Module%2004#module-04-stacks-and-queues-) - Stacks and Queues.
+- [ ] [Module 05](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/tree/main/Algorithms%20Part%2001/Module%2005#module-05-elementary-sorts-) - Elementary Sorts.
+- [ ] [Module 06](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/tree/main/Algorithms%20Part%2001/Module%2006#module-06-mergesort-) - Mergesort.
+- [ ] [Module 07](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/tree/main/Algorithms%20Part%2001/Module%2007#module-07-quicksort-) - Quicksort.
+- [ ] [Module 08](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/blob/main/Algorithms%20Part%2001/Module%2008/README.md#module-08-priority-queues-) - Priority Queues.
+- [ ] [Module 09](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/tree/main/Algorithms%20Part%2001/Module%2009#module-09-elementary-symbol-tables-) - Elementary Symbol Tables.
+- [ ] [Module 10](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/tree/main/Algorithms%20Part%2001/Module%2010#module-10-balanced-search-trees-) - Balanced Search Trees.
+- [ ] [Module 11](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/tree/main/Algorithms%20Part%2001/Module%2011#module-11-geometric-applications-of-bsts-) - Geometric Applications of BSTs.
+- [ ] [Module 12](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/tree/main/Algorithms%20Part%2001/Module%2012#module-12-hash-tables-) - Hash Tables.
+- [ ] [Module 13](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/tree/main/Algorithms%20Part%2001/Module%2013#module-13-symbol-table-applications-) - Symbol Table Applications.
 
 #### Additional stuff.
 
@@ -1214,11 +1214,36 @@ alt="Algorithms fourth edition reading progression!"
 
 #### The Quizzes and Labs.
 
-* **Section 02**:
-    * *Quiz*:
-        * [Quiz 01: xxxx](#).
-    * *Practice programming assignment*:
-        * [Practice programming assignment 01: Hello, World](#).
+* **Module 01**:
+    * *Question*:
+        * [Question 01 - Course Introduction](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/tree/main/Algorithms%20Part%2001/Module%2001#question-01-). ✅
+    * *Practice Programming Assignment*:
+        * [Hello, World](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/tree/main/Algorithms%20Part%2001/Module%2001#hello-world-). ✅
+* **Module 02**:
+    * *Question*:
+        * [Question 02 - Dynamic Connectivity](#).
+    * *Programming Assignment*:
+        * [Percolation](#).
+    * *Programming Assignment*:
+        * [Interview Questions: Union–Find (ungraded)](#).
+* **Module 03**:
+* **Module 04**:
+* **Module 05**:
+* **Module 06**:
+* **Module 07**:
+* **Module 08**:
+* **Module 09**:
+* **Module 10**:
+* **Module 11**:
+* **Module 12**:
+* **Module 13**:
+
+
+
+
+
+
+
 
 <p 
 align="center">
@@ -1444,7 +1469,7 @@ align="center">
 
 <hr>
 
-<p align="center">
+<p align="center"/>
     <img 
     src="Data_Structures_And_Performance_Specialization_Caption.png" 
     alt="Data structures and performance specialization caption caption!" 
@@ -1453,11 +1478,11 @@ align="center">
 </p> 
 
 <p 
-align="center">
+align="center"/>
     <img 
-    src="Data_Structures_And_Performance_Course_Specialization_Description.PNG" 
-    alt="Data structures and algorithms specialization description!" 
-    style="width:690px" 
+        src="Data_Structures_And_Performance_Course_Specialization_Description.PNG" 
+        alt="Data structures and algorithms specialization description!" 
+        style="width:690px" 
     />
 </p>
 
@@ -1481,7 +1506,7 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 
 <p 
 id="Logo_Combination" 
-align="center">
+align="center"/>
     <img 
     src="#" 
     alt="course intros" 

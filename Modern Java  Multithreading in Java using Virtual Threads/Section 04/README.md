@@ -253,7 +253,7 @@ public class MaxVirtualThreads {
 1. **Virtual Thread A** is mapped into **Carrier Thread 1**!
 
 > [!NOTE]
-> Number of the **Platform Threads**/**Carrier Threads** is a number of cores!
+> 📝 Number of the **Platform Threads**/**Carrier Threads** is a number of cores! 📝
 
 <div align="center">
     <img 

@@ -108,7 +108,8 @@ The Concurrency Challenges & Solutions.
 1. We will apply our `synchronized` for our old user case!
 
 > [!IMPORTANT]
-> ⚠️ **Rule of Thumb (very important)** ⚠️
+>
+> ❗ **Rule of Thumb (very important)** ❗
 > One should be using `synchronize` where the **shared data is**, not **where it is used**!
 
 - We will be using `synchronized` **keyword** on the shared object.
@@ -692,12 +693,14 @@ public class Main {
     - So naturally **getter** and **setter** are also!
 
 > [!NOTE]  
+>
 > 📝 Remember! 📝
-> ✅ `int` → primitive
-> ❌ `int []` → object/reference type
+>   - ✅ `int` → primitive!
+>   - ❌ `int []` → object/reference type!
 
 > [!WARNING]
-> 🛑 `long` and `double` are exception to the rules! 🛑
+>
+> ⚠️ `long` and `double` are exception to the rules! ⚠️
 
 <div align="center">
     <img src="Atomic_Operations_Primitives.PNG" width="600" alt="Threads multithreading."/>
