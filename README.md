@@ -89,6 +89,30 @@ align="center">
     - `git config --global http.postBuffer 524288000`.
     - `git config --global core.longpaths true`.
 
+
+<p 
+align="center"/>
+    <a 
+        href="https://www.youtube.com/watch?v=8jrKl4teAjY"  
+        target="_blank"
+    />
+        <img
+            src="Java_The_Movie_Trailer.jpg"
+            alt="Can't get you out of my mind, Java!"
+            id="#?trk=public_profile_see-credential"
+            style="height: 300px; width: 600px;"
+        />
+    </a>
+    <br>
+    <img
+        src="Java.jpg"
+        alt="Be hot like peon with java and get babes!"
+        id="#?trk=public_profile_see-credential"
+        style="height: 500px; width: 300px;"
+    />
+</p>
+
+
 <p align="center">
     <img 
     id="Java_Multithreading_Concurrency_And_Performance_Optimization_Caption?trk=public_profile_see-credential"
@@ -134,7 +158,7 @@ align="center"/>
     <img 
     src="I_Have_Same_Smile_Finish.gif" 
     alt="course intros" 
-    style="width:490px;height:210px;"
+    style="width:530px;height:260px;"
     />
     <img 
     src="Dummy_Cert.png" 
@@ -1113,12 +1137,23 @@ align="center">
 
 #### Progress/Curriculum.
 
-- [ ] [Section 01](#) - Add here.
+- [x] [Module 01](#) - Course Introduction. ✅
+- [ ] [Module 02](#) - Union-Find.
+- [ ] [Module 03](#) - Analysis of Algorithms.
+- [ ] [Module 04](#) - Stacks and Queues.
+- [ ] [Module 05](#) - Elementary Sorts.
+- [ ] [Module 06](#) - Mergesort.
+- [ ] [Module 07](#) - Quicksort.
+- [ ] [Module 08](#) - Priority Queues.
+- [ ] [Module 09](#) - Elementary Symbol Tables.
+- [ ] [Module 10](#) - Balanced Search Trees.
+- [ ] [Module 11](#) - Geometric Applications of BSTs.
+- [ ] [Module 12](#) - Hash Tables.
+- [ ] [Module 13](#) - Symbol Table Applications.
 
 #### Additional stuff.
 
-- [ ] Add here.
-- [ ] Add here.
+
 - [ ] Add here.
 
 <details>
