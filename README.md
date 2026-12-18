@@ -1,23 +1,23 @@
-<!-- TODO teeh enterin painalluksent, kts ala -->
-
 <!-- 
 
 We are using following structure:
 
 <p 
-align="center">
+align="center"/>
     <img
-    src="Jackson_Quick_Start_JSON_Serialization_With_Java_Made_Easy_Caption.png"
-    alt="Jackson quick start json serialization with java made easy caption!"
-    style="width:1600px;height:120px;"
+        src="Jackson_Quick_Start_JSON_Serialization_With_Java_Made_Easy_Caption.png"
+        alt="Jackson quick start json serialization with java made easy caption!"
+        id="Java_Multithreading_Concurrency_And_Performance_Optimization_Description?trk=public_profile_see-credential" 
+        style="width:1600px;height:120px;"
     />
 </p> 
 <p 
-align="center">
+align="center"/>
     <img
-    id="Jackson_Quick_Start_JSON_Serialization_With_Java_Made_Easy_Description?trk=public_profile_see-credential" src="Jackson_Quick_Start_JSON_Serialization_With_Java_Made_Easy_Description.png"
-    alt="Jackson quick start json serialization with java made easy description!"
-    style="width:590px; height:160px;"
+        src="Jackson_Quick_Start_JSON_Serialization_With_Java_Made_Easy_Description.png"
+        alt="Jackson quick start json serialization with java made easy description!"
+        id="Jackson_Quick_Start_JSON_Serialization_With_Java_Made_Easy_Description?trk=public_profile_see-credential" 
+        style="width:590px; height:160px;"
     />
 </p>
 -->
@@ -68,20 +68,22 @@ align="center">
 	- **Answer:** **D**. here can be the examplaniton!
  -->
 
-<p align="center">
+<p align="center"/>
     <img 
-    id="Algorithms_And_Data_Structures_With_Some_Optimization_Courses_Caption?trk=public_profile_see-credential" src="Algorithms_And_Data_Structures_With_Some_Optimization_Courses_Caption.png"
-    style="width:900px;height:140px;"
+        src="Algorithms_And_Data_Structures_With_Some_Optimization_Courses_Caption.png"
+        id="Algorithms_And_Data_Structures_With_Some_Optimization_Courses_Caption?trk=public_profile_see-credential" 
+        style="width:900px;height:140px;"
     />
     <text>Attempt to study <b>Data Structures</b>, <b>Optimization</b> and <b>Algorithms</b> related topics!</text>
 </p>
 
-<p align="center">
+<p align="center"/>
    <img 
-    src="Java_Monolith_Optimization_Repostiory_Graphic.gif"
-    alt="Java Monolith Optimization Repostiory Graphic" 
-    width="500" 
-    height="350"
+        src="Java_Monolith_Optimization_Repostiory_Graphic.gif"
+        alt="Java monolith optimization repostiory graphic!"
+        id="add here?trk=public_profile_see-credential" 
+        width="550" 
+        height="400"
     />
 </p>
 
@@ -113,19 +115,23 @@ align="center"/>
 </p>
 
 
-<p align="center">
+<p 
+align="center"/>
     <img 
-    id="Java_Multithreading_Concurrency_And_Performance_Optimization_Caption?trk=public_profile_see-credential"
-    src="Java_Multithreading_Concurrency_And_Performance_Optimization_Caption.png" 
-    alt="Java multithreading concurrency and performance optimization caption!" 
-    style="width:1600px;height:120px;"
+        src="Java_Multithreading_Concurrency_And_Performance_Optimization_Caption.png" 
+        alt="Java multithreading concurrency and performance optimization caption!"
+        id="Java_Multithreading_Concurrency_And_Performance_Optimization_Caption?trk=public_profile_see-credential"
+        style="width:1600px;height:120px;"
     />
 </p>
 
-<p align="center">
+<p 
+align="center"/>
     <img
-    id="Java_Multithreading_Concurrency_And_Performance_Optimization_Description?trk=public_profile_see-credential" src="Java_Multithreading_Concurrency_And_Performance_Optimization_Description.PNG" 
-    style="width: 680px;"
+        src="Java_Multithreading_Concurrency_And_Performance_Optimization_Description.PNG" 
+        alt="Java multithreading concurrency and performance optimization description!"
+        id="Java_Multithreading_Concurrency_And_Performance_Optimization_Description?trk=public_profile_see-credential" 
+        style="width: 680px;"
     />
 </p>
 
@@ -134,8 +140,7 @@ All course material from *Java Multithreading, Concurrency & Performance Optimiz
 
 > While working in the 🏛️**Nordea**🏛️, we were working with an old legacy system that was making **two concurrent** calls to a shared resource, causing inconsistent results that only appeared sometimes. The issue was subtle and difficult to reproduce, making it even harder to diagnose. What made it even harder was not runnable on our local environment! 🐟 
 >
-> A recent course I had taken on *Java Multithreading Concurrency And Performance Optimization* proved invaluable. It helped me identify the race condition and apply the `synchronized` keyword correctly to control access to the critical section. With proper thread coordination in place, the system stabilized without requiring a major rewrite of the legacy code. 🐟 <br><br>
-~ *DevelopersCradle*
+> A recent course I had taken on *Java Multithreading Concurrency And Performance Optimization* proved invaluable. It helped me identify the race condition and apply the `synchronized` keyword correctly to control access to the critical section. With proper thread coordination in place, the system stabilized without requiring a major rewrite of the legacy code. 🐟 <br><br> ~ *DevelopersCradle*
 
 Contains my own with my own visual notes ✍️ with some course material to enforce learning experience.
 
@@ -156,14 +161,16 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 id="Logo_Combination" 
 align="center"/>
     <img 
-    src="I_Have_Same_Smile_Finish.gif" 
-    alt="course intros" 
-    style="width:530px;height:260px;"
+        src="I_Have_Same_Smile_Finish.gif" 
+        alt="course intros" 
+        id="add here?trk=public_profile_see-credential"  
+        style="width:530px;height:260px;"
     />
     <img 
-    src="Dummy_Cert.png" 
-    alt="course intros" 
-    style="width:490px;height:310px;"
+        src="Dummy_Cert.png" 
+        alt="course intros" 
+        id="add here?trk=public_profile_see-credential"  
+        style="width:490px;height:310px;"
     />
 </p>
 
@@ -312,7 +319,7 @@ id="Cleaning_Images_Links" open="true"> <b>Cleaning the images with the link and
 * **Section 05** - Data Sharing Between Threads.
     * *Quiz*:
         * [Quiz 05: Stack & Heap Memory Regions](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/tree/main/Java%20Multithreading,%20Concurrency%20and%20Performance%20Optimization/Section%2005#quiz-05-stack--heap-memory-regions).
-* **Section 06** - The Concurrency Challenges & Solutions.
+* **Section 06** - The Concurrency Challenges and Solutions.
     * *Quiz*:
         * [Quiz 06: Critical Section & Synchronization](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/blob/main/Java%20Multithreading,%20Concurrency%20and%20Performance%20Optimization/Section%2006/README.md#quiz-06-critical-section--synchronization).
         * [Quiz 07: Atomic Operations, Volatile & Metrics practical example](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/blob/main/Java%20Multithreading,%20Concurrency%20and%20Performance%20Optimization/Section%2006/README.md#quiz-07-atomic-operations-volatile--metrics-practical-example).
@@ -354,16 +361,20 @@ id="Cleaning_Images_Links" open="true"> <b>Cleaning the images with the link and
 <p 
 align="center"/>
     <img 
-    src="Multithreading_Comma_Parallel_And_Asynchronous_Coding_In_Modern_Java_Caption.png" 
-    alt="Multithreading, Pparallel and asynchronous coding in modern java caption!" style="width:990px;height:110px;"
+        src="Multithreading_Comma_Parallel_And_Asynchronous_Coding_In_Modern_Java_Caption.png" 
+        alt="Multithreading, parallel and asynchronous coding in modern java caption!" 
+        id="Multithreading_Comma_Parallel_And_Asynchronous_Coding_In_Modern_Java_Caption?trk=public_profile_see-credential" 
+        style="width:990px;height:110px;"
     />
 </p>
 
 <p 
 align="center"/>
-    <img src="Multithreading_Comma_Parallel_And_Asynchronous_Coding_In_Modern_Java_Description.PNG"
-    alt="Multithreading, parallel and asynchronous coding in modern java description!" 
-    style="width:690px"
+    <img 
+        src="Multithreading_Comma_Parallel_And_Asynchronous_Coding_In_Modern_Java_Description.PNG"
+        alt="Multithreading, parallel and asynchronous coding in modern java description!" 
+        id="Multithreading_Comma_Parallel_And_Asynchronous_Coding_In_Modern_Java_Description?trk=public_profile_see-credential" 
+        style="width:690px"
     />
 </p>
 
@@ -391,14 +402,18 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 
 <p 
 id="Logo_Combination" 
-align="center">
+align="center"/>
     <img 
-    src="Dummy_Cert.png" 
-    alt="change this!" 
-    style="width:590px;height:440px;"
+        src="Dummy_Cert.png" 
+        alt="change this!"
+        id="add here?trk=public_profile_see-credential"  
+        style="width:590px;height:440px;"
     />
     <img
-     id="add here?trk=public_profile_see-credential" src="add her" alt="add here!" width="600"
+        src="add her" 
+        alt="add here!" 
+        id="add here?trk=public_profile_see-credential" 
+        width="600"
     />
 </p>
 
@@ -462,20 +477,22 @@ open="true"> <i>Course map for the </i><b> Modern Java Courses!</b> </summary>
 </details>
 
 <p 
-align="center">
+align="center"/>
     <img 
-    src="Modern_Java_Multithreading_In_Java_Using_Virtual_Threads_Caption.PNG"
-    alt="Modern java multithreading in java using virtual threads caption!" 
-    style="width:990px;height:110px;"
+        src="Modern_Java_Multithreading_In_Java_Using_Virtual_Threads_Caption.PNG"
+        alt="Modern java multithreading in java using virtual threads caption!" 
+        id="Modern_Java_Multithreading_In_Java_Using_Virtual_Threads_Caption?trk=public_profile_see-credential"
+        style="width:990px;height:110px;"
     />
 </p>
 
 <p 
-align="center">
+align="center"/>
     <img
-    src="Modern_Java_Multithreading_In_Java_Using_Virtual_Threads_Description.PNG" 
-    alt="Modern java multithreading in java using virtual threads description!"
-    style="width:690px"
+        src="Modern_Java_Multithreading_In_Java_Using_Virtual_Threads_Description.PNG" 
+        alt="Modern java multithreading in java using virtual threads description!"
+        id="Modern_Java_Multithreading_In_Java_Using_Virtual_Threads_Description?trk=public_profile_see-credential"
+        style="width:690px"
     />
 </p> 
 
@@ -504,13 +521,18 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 
 <p 
 id="Logo_Combination" 
-align="center">
+align="center"/>
     <img 
-    src="Me_At_Polar.png" 
-    alt="I had hard time in Polar interview, but was rejected. Now i have masterd the things, which they were asking for! Difficulties makes you stronger!" 
-    style="width:590px;height:440px;"
+        src="Me_At_Front_Of_Polar.png" 
+        alt="I had hard time in Polar interview, but was rejected. Now i have masterd the things, which they were asking for! Difficulties makes you stronger!" 
+        id="Me_At_Front_Of_Polar?trk=public_profile_see-credential"
+        style="width:590px;height:440px;"
     />
-    <img id="Modern_Java_Multithreading_In_Java_Using_Virtual_Threads_Certificate?trk=public_profile_see-credential" src="Modern_Java_Multithreading_In_Java_Using_Virtual_Threads_Certificate.jpg" alt="Modern java multithreading in java using virtual threads certificate!" width="600"
+    <img 
+        src="Modern_Java_Multithreading_In_Java_Using_Virtual_Threads_Certificate.jpg"
+        alt="Modern java multithreading in java using virtual threads certificate!" 
+        id="Modern_Java_Multithreading_In_Java_Using_Virtual_Threads_Certificate?trk=public_profile_see-credential" 
+        width="600"
     />
 </p>
 
@@ -542,21 +564,29 @@ align="center">
     * *Quiz*:
         * [Quiz 01: Platform Threads and Virtual Threads](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/tree/main/Modern%20Java%20%20Multithreading%20in%20Java%20using%20Virtual%20Threads/Section%2004#quiz-01-platform-threads-and-virtual-threads-). ✅
 
-# Java 26: Virtual Threads, Concurrency Masterclass [Hands-On].
+<p 
+align="center"/>
+    <img 
+        src="Java_26_Virtual_Threads_Concurrency_Masterclass_Hands_On_Caption.png"
+        alt="Java 26 virtual threads concurrency masterclass hands on caption!" 
+        id="Java_26_Virtual_Threads_Concurrency_Masterclass_Hands_On_Caption?trk=public_profile_see-credential"
+        style="width:990px;height:110px;"
+    />
+</p>
 
 <p 
-align="center">
+align="center"/>
     <img
-    src="Java_26_Virtual_Threads_Concurrency_Masterclass_Hands-On_Description.PNG" 
-    alt="Modern java multithreading in java using virtual threads description!"
-    style="width:690px"
+        src="Java_26_Virtual_Threads_Concurrency_Masterclass_Hands_On_Description.PNG" 
+        alt="Java_26_Virtual_Threads_concurrency masterclass hands on description!"
+        id="Java_26_Virtual_Threads_Concurrency_Masterclass_Hands_On_Description?trk=public_profile_see-credential"
+        style="width:690px"
     />
 </p> 
 
 All course material from *Java 26: Virtual Threads, Concurrency Masterclass [Hands-On]* by **Vinoth Selvaraj**.
 
-> . 🐟 <br><br>
-> ~ DevelopersCradle
+>. 🐟 <br><br> ~ DevelopersCradle
 
 Contains my own with my own visual notes ✍️ with some course material to enforce learning experience.
 
@@ -577,15 +607,19 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 
 <p 
 id="Logo_Combination" 
-align="center">
+align="center"/>
     <img 
-    src="#" 
-    alt="I had hard time in Polar interview, but was rejected. Now i have masterd the things, which they were asking for! Difficulties makes you stronger!" 
-    style="width:590px;height:440px;"/>
-    <img id="Modern_Java_Multithreading_In_Java_Using_Virtual_Threads_Certificate?trk=public_profile_see-credential"
-    src="#" 
-    alt="Modern java multithreading in java using virtual threads certificate!" 
-    width="600"
+        src="Dummy_Cert.png" 
+        alt="todo!" 
+        id="#?trk=public_profile_see-credential"
+        style="width:590px;height:440px;"
+    />
+    <img 
+        src="#"
+        alt="Modern java multithreading in java using virtual threads certificate!" 
+        id="#?
+        trk=public_profile_see-credential"
+        width="600"
     />
 </p>
 
@@ -605,28 +639,29 @@ align="center">
     * *Quiz*:
         * [Quiz 00: Platform Threads and Virtual Threads](#).
 
-
 <p 
-align="center">
-    <img 
-    src="Data_Structures_And_Algorithms_With_Visualizations_With_Java_Caption.png" alt="Data_Structures_And_Algorithms_With_Visualizations_With_Java_Caption.png"
-    style="width:950px;height:120px;"
+align="center"/>
+    <img
+        src="Data_Structures_And_Algorithms_With_Visualizations_With_Java_Caption.png" 
+        alt="Data_Structures_And_Algorithms_With_Visualizations_With_Java_Caption.png"
+        id="Data_Structures_And_Algorithms_With_Visualizations_With_Java_Caption?trk=public_profile_see-credential" 
+        style="width:950px;height:120px;"
     />
 </p>
 
 <p 
-align="center">
+align="center"/>
     <img 
-    src="Data_Structures_And_Algorithms_With_Visualizations_Description.JPG" 
-    alt="Free data Structures and Algorithm" 
-    style="width:550px;height:250px;"
+        src="Data_Structures_And_Algorithms_With_Visualizations_Description.JPG" 
+        alt="Data structures and algorithms with visualizations description!"
+        id="Data_Structures_And_Algorithms_With_Visualizations_Description?trk=public_profile_see-credential"
+        style="width:550px;height:250px;"
     />
 </p>
 
 All course material from *Data Structures and Algorithms with Visualizations with Java* by from **Dinesh Varyani**.
 
-> Add here some <br><br>
-> ~ *DevelopersCradle*
+> Add here some <br><br> ~ *DevelopersCradle*
 
 Contains my own with my own visual notes ✍️ with some course material to enforce learning experience.
 
@@ -648,17 +683,19 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 -->
 
 <p 
-id="Logo_Combination" 
-align="center">
+id="Logo_Combination?trk=public_profile_see-credential" 
+align="center"/>
     <img 
-    src="add here" 
-    alt="change this!" 
-    style="width:590px;height:440px;"/>
+        src="add here" 
+        alt="change this!" 
+        id="add here?trk=public_profile_see-credential" 
+        style="width:590px;height:440px;"
+    />
     <img
-    id="add here?trk=public_profile_see-credential" 
-    src="add her" 
-    alt="add here!" 
-    width="600"
+        src="add her" 
+        alt="add here!" 
+        id="add here?trk=public_profile_see-credential" 
+        width="600"
     />
 </p>
 
@@ -713,19 +750,23 @@ align="center">
 
 - [ ] Add first captions for all the chapters, like `#someThing`, so can be linked.
 
-<p align="center">
+<p 
+align="center"/>
     <img 
-    id="Data_Structures_Easy_To_Advanced_Course_Caption" 
-    src="Data_Structures_Easy_To_Advanced_Course_Caption.png" 
-    style="width:900px;height:140px;"
+        src="Data_Structures_Easy_To_Advanced_Course_Caption.png" 
+        alt="Data structures easy to advanced course caption!" 
+        id="Data_Structures_Easy_To_Advanced_Course_Caption?trk=public_profile_see-credential" 
+        style="width:900px;height:140px;"
     />
 </p>
 
-<p align="center">
+<p 
+align="center"/>
     <img 
-    src="Learn_Data_Structures_From_A_Google_Engineer_Description.jpg" 
-    alt="Learn Data Structures From A Google Engineer Description" 
-    style="width:500px;"
+        src="Learn_Data_Structures_From_A_Google_Engineer_Description.jpg" 
+        alt="Learn data structures from a google engineer description!" 
+        id="Learn_Data_Structures_From_A_Google_Engineer_Description?trk=public_profile_see-credential" 
+        style="width:500px;"
     />
 </p>
 
@@ -751,15 +792,19 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 -->
 
 <p 
-id="Logo_Combination" 
-align="center">
+id="Logo_Combination?trk=public_profile_see-credential" 
+align="center"/>
     <img 
-    src="add here" 
-    alt="change this!" 
-    style="width:590px;height:440px;"
+        src="add here" 
+        alt="change this!" 
+        id="add here?trk=public_profile_see-credential" 
+        style="width:590px;height:440px;"
     />
     <img
-     id="add here?trk=public_profile_see-credential" src="add her" alt="add here!" width="600"
+        src="add her"
+        alt="add here!" 
+        id="add here?trk=public_profile_see-credential" 
+        width="600"
     />
 </p>
 
@@ -836,7 +881,8 @@ align="center">
 align="center"/>
     <img 
         src="Data_Structures_And_Algorithms_Deep_Dive_Using_Java_Caption.png" 
-        id="Data_Structures_And_Algorithms_Deep_Dive_Using_Java_Caption" 
+        alt="Data structures and algorithms deep dive using java caption!"
+        id="Data_Structures_And_Algorithms_Deep_Dive_Using_Java_Caption?trk=public_profile_see-credential" 
         style="width:1200px;height:130px;"
     />
 </p>
@@ -845,7 +891,8 @@ align="center"/>
 align="center"/>
     <img 
         src="Data_Structures_And_Algorithms_Deep_Dive_Using_Java_Description.png"
-        id="Data_Structures_And_Algorithms_Deep_Dive_Using_Java_Description" 
+        alt="Data structures and algorithms deep dive using java description!"
+        id="Data_Structures_And_Algorithms_Deep_Dive_Using_Java_Description?trk=public_profile_see-credential" 
         style="width:600px;height:210px;"
     />
 </p>
@@ -874,18 +921,19 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 -->
 
 <p 
-id="Logo_Combination" 
-align="center">
+id="Logo_Combination?trk=public_profile_see-credential" 
+align="center"/>
     <img 
-    src="add here" 
-    alt="change this!" 
-    style="width:590px;height:440px;"
+        src="add here" 
+        alt="change this!" 
+        id="add here?trk=public_profile_see-credential" 
+        style="width:590px;height:440px;"
     />
     <img
-    id="add here?trk=public_profile_see-credential" 
-    src="add her"
-    alt="add here!" 
-    width="600"
+        src="add her"
+        alt="add here!" 
+        id="add here?trk=public_profile_see-credential" 
+        width="600"
     />
 </p>
 
@@ -919,19 +967,22 @@ align="center">
         * [Some here](#).
 
 <p 
-align="center">
+align="center"/>
     <img 
-    id="Java_Data_Structures_And_Algorithms_Plus_Leetcode_Exercises_Caption"
-    src="Java_Data_Structures_And_Algorithms_Plus_LEETCODE_Exercises_Caption.png"
-    alt="Java Data Structures And Algorithms Plus LEETCODE Exercises Caption" 
-    style="width:990px;height:110px;"
+        src="Java_Data_Structures_And_Algorithms_Plus_LEETCODE_Exercises_Caption.png"
+        alt="Java Data Structures And Algorithms Plus LEETCODE Exercises Caption" 
+        id="Java_Data_Structures_And_Algorithms_Plus_Leetcode_Exercises_Caption"
+        style="width:990px;height:110px;"
     />
 </p>
 
-<p align="center">
-    <img src="Java_Data_Structures_And_Algorithms_Plus_LEETCODE_Excervice_Description.PNG" 
-    alt="Java Data Structures And Algorithms Plus LEETCODE Excervice Description!"
-    style="width:690px" 
+<p 
+align="center"/>
+    <img 
+        src="Java_Data_Structures_And_Algorithms_Plus_LEETCODE_Excervice_Description.PNG" 
+        alt="Java Data Structures And Algorithms Plus LEETCODE Excervice Description!"
+        id="Java_Data_Structures_And_Algorithms_Plus_LEETCODE_Excervice_Description?trk=public_profile_see-credential"
+        style="width:690px" 
     />
 </p>
 
@@ -959,7 +1010,7 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 ?trk=public_profile_see-credential 
 -->
 
-<div align="center">
+<div align="center"/>
     Insert certificate here when completed
 </div>
 
@@ -967,32 +1018,32 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 
 #### Progress/Curriculum.
 
-- [x] [Section 01](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/tree/main/Java%20Data%20Structures%20and%20Algorithms%20plus%20LEETCODE%20Exercises/Section%2001#chapter-01---introduction): Introduction. ✅
-- [x] [Section 02](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/tree/main/Java%20Data%20Structures%20and%20Algorithms%20plus%20LEETCODE%20Exercises/Section%2002#chapter-02-big-o): Big O. ✅
-- [x] [Section 03](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/tree/main/Java%20Data%20Structures%20and%20Algorithms%20plus%20LEETCODE%20Exercises/Section%2003#section-03---classes--references): Classes & References. ✅
-- [ ] [Section 04](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/blob/main/Java%20Data%20Structures%20and%20Algorithms%20plus%20LEETCODE%20Exercises/Section%2004/README.md#chapter-04-linked-lists): Linked Lists. ⚠️ In progress! ⚠️
-- [ ] [Section 05](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/tree/main/Java%20Data%20Structures%20and%20Algorithms%20plus%20LEETCODE%20Exercises/Section%2005#section-05-ll-coding-exercises): LL: Coding Exercises.
-- [ ] [Section 06](#): LL: Interview / LeetCode Exercises.
-- [ ] [Section 07](#): Doubly Linked Lists.
-- [ ] [Section 08](#): DLL: Coding Exercises.
-- [ ] [Section 09](#): DLL: Interview / LeetCode Exercises.
-- [ ] [Section 10](#): Stacks & Queues.
-- [ ] [Section 11](#): S&Q: Coding Exercises.
-- [ ] [Section 12](#): S&Q: Interview / LeetCode Exercises.
-- [ ] [Section 13](#): Trees.
-- [ ] [Section 14](#): BST: Coding Exercises.
-- [ ] [Section 15](#): BST: Interview / LeetCode Exercises.
-- [ ] [Section 16](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/tree/main/Java%20Data%20Structures%20and%20Algorithms%20plus%20LEETCODE%20Exercises/Section%2016#section-16-hash-tables): Hash Tables. ⚠️ In progress! ⚠️
+- [x] [Section 01](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/tree/main/Java%20Data%20Structures%20and%20Algorithms%20plus%20LEETCODE%20Exercises/Section%2001#chapter-01---introduction) - Introduction. ✅
+- [x] [Section 02](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/tree/main/Java%20Data%20Structures%20and%20Algorithms%20plus%20LEETCODE%20Exercises/Section%2002#chapter-02-big-o) - Big O. ✅
+- [x] [Section 03](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/tree/main/Java%20Data%20Structures%20and%20Algorithms%20plus%20LEETCODE%20Exercises/Section%2003#section-03---classes--references) - Classes & References. ✅
+- [ ] [Section 04](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/blob/main/Java%20Data%20Structures%20and%20Algorithms%20plus%20LEETCODE%20Exercises/Section%2004/README.md#chapter-04-linked-lists) - Linked Lists. ⚠️ In progress! ⚠️
+- [ ] [Section 05](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/tree/main/Java%20Data%20Structures%20and%20Algorithms%20plus%20LEETCODE%20Exercises/Section%2005#section-05-ll-coding-exercises) - LL - Coding Exercises.
+- [ ] [Section 06](#) - LL - Interview / LeetCode Exercises.
+- [ ] [Section 07](#) - Doubly Linked Lists.
+- [ ] [Section 08](#) - DLL - Coding Exercises.
+- [ ] [Section 09](#) - DLL - Interview / LeetCode Exercises.
+- [ ] [Section 10](#) - Stacks and Queues.
+- [ ] [Section 11](#) - S and Q - Coding Exercises.
+- [ ] [Section 12](#) - S and Q - Interview / LeetCode Exercises.
+- [ ] [Section 13](#) - Trees.
+- [ ] [Section 14](#) - BST - Coding Exercises.
+- [ ] [Section 15](#) - BST - Interview / LeetCode Exercises.
+- [ ] [Section 16](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/tree/main/Java%20Data%20Structures%20and%20Algorithms%20plus%20LEETCODE%20Exercises/Section%2016#section-16-hash-tables) - Hash Tables. ⚠️ In progress! ⚠️
 
 #### The Quizzes and Labs.
 
-* **Section 02**:
+* **Section 02** - Big O:
     * *Quiz*:
         * [Quiz 01: Big O](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/blob/main/Java%20Data%20Structures%20and%20Algorithms%20plus%20LEETCODE%20Exercises/Section%2002/README.md#quiz-01-big-o).
     * *Coding Exercise*:
         * [Coding Exercise 01: Big O: O(n)](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/blob/main/Java%20Data%20Structures%20and%20Algorithms%20plus%20LEETCODE%20Exercises/Section%2002/README.md#coding-exercise-01--big-o-on).
 
-* **Section 05**:
+* **Section 05** - LL - Coding Exercises:
     * *Coding Exercise*:
         * [Coding Exercise 02: LL: Constructor](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/tree/main/Java%20Data%20Structures%20and%20Algorithms%20plus%20LEETCODE%20Exercises/Section%2005#coding-exercise-02-ll-constructor).
         * [Coding Exercise 03: LL: Append](#).
@@ -1005,7 +1056,7 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
         * [Coding Exercise 10: LL: Remove](#).
         * [Coding Exercise 11: LL: Reverse](#).
 
-* **Section 12**:
+* **Section 12** - S and Q - Interview / LeetCode Exercises:
     * *Coding Exercise*:
         * [Coding Exercise 40: Stack: Push for a Stack That Uses an ArrayList (** Interview Question)](#).
         * [Coding Exercise 41: Stack: Pop for a Stack That Uses an ArrayList (** Interview Question)](#).
@@ -1015,12 +1066,12 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
         * [Coding Exercise 45: Queue Using Stacks: Enqueue (** Interview Question)](#).
         * [Coding Exercise 46: Queue Using Stacks: Dequeue (** Interview Question)](#).
 
-* **Section 15**:
+* **Section 15** - BST - Interview / LeetCode Exercises:
     * *Quiz*:
         * [...](#).
     * *Coding Exercise*:
         * [...](#).
-* **Section 16**:
+* **Section 16** - Hash Tables:
     * *Quiz*:
         * [Quiz 05: Hash Table Big O](#).
     * *Coding Exercise*:
@@ -1032,18 +1083,21 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
     - [Check the cheat sheet](https://www.bigocheatsheet.com/).
 
 <p 
-align="center">
+align="center"/>
     <img
-    id="Performance_Optimization" 
-    src="How_I_Got_Good_At_Algorithms_And_Data_Structures_Caption.png"
-    style="width: 900px; height: 100px"
+        src="How_I_Got_Good_At_Algorithms_And_Data_Structures_Caption.png"
+        alt="How i got good at algorithms and data structures caption!" 
+        id="How_I_Got_Good_At_Algorithms_And_Data_Structures_Caption" 
+        style="width: 900px; height: 100px"
     />
 </p>
 
 <p 
-align="center">
+align="center"/>
     <img 
-    id="How_To_Get_Good_At_l33t_Code_By_Nich_White_Learning_Path_Description" src="How_To_Get_Good_At_l33t_Code_By_Nich_White_Learning_Path_Description.jpg"
+    src="How_To_Get_Good_At_l33t_Code_By_Nich_White_Learning_Path_Description.jpg"
+    id="How_To_Get_Good_At_l33t_Code_By_Nich_White_Learning_Path_Description?trk=public_profile_see-credential" 
+    alt="How to get good at l33t code by nich white learning path description!" 
     style=" width: 400px;"
     />
 </p>
@@ -1055,18 +1109,18 @@ align="center">
 
 <details>
 
-
 <summary 
 id="Must_Know_Fundementals_For_Algorithms"
 open="true"> <b> Must know fundementals, check here before! </b> </summary>
 
 <p 
-align="center">
+align="center"/>
     <br>
         <img 
-        src="Solving_Leet_Code_Prerequisites.PNG" 
-        alt="Algorithms part one caption!" 
-        style="width:390px;height:110px;"
+            src="Solving_Leet_Code_Prerequisites.PNG" 
+            alt="Solving leet code prerequisites!" 
+            id="Solving_Leet_Code_Prerequisites?trk=public_profile_see-credential" 
+            style="width:390px;height:110px;"
         />
     <br>
 </p>
@@ -1074,28 +1128,28 @@ align="center">
 </details>
 
 <p 
-align="center">
+align="center"/>
     <img
-    id="Performance_Optimization" 
-    src="Algorithms_Part_One_Caption.png"
-    style="width: 1000px; height: 120px"
+        src="Algorithms_Part_One_Caption.png"
+        alt="Algorithms part one caption!" 
+        id="Algorithms_Part_One_Caption?trk=public_profile_see-credential" 
+        style="width: 1000px; height: 120px"
     />
 </p>
 
-
 <p 
-align="center">
+align="center"/>
     <img 
-    src="Algorithms_Part_01_Description.PNG" 
-    alt="Algorithms part 01 description!" 
-    style="width:690px" 
+        src="Algorithms_Part_01_Description.PNG" 
+        alt="Algorithms part 01 description!"
+        id="Algorithms_Part_01_Description?trk=public_profile_see-credential"  
+        style="width:690px" 
     />
 </p>
 
 All course material from *Algorithms, Part I* by **Kevin Wayne** and **Robert Sedgewick**.
 
-> Add here some story. 🐟 <br><br>
-> ~ *DevelopersCradle*
+> Add here some story. 🐟 <br><br> ~ *DevelopersCradle*
 
 Contains my own with my own visual notes ✍️ with some course material to enforce learning experience.
 
@@ -1122,13 +1176,13 @@ align="center"/>
         src="Algorithms_Shines_In_Halls_Of_Nordea.gif" 
         alt="Algorithms shines in halls of nordea!" 
         style="width:450px;height:500px;"
-        id="Modern_Java_Multithreading_In_Java_Using_Virtual_Threads_Certificate?trk=public_profile_see-credential"
+        id="#?trk=public_profile_see-credential"
     />
     <img 
         src="Dummy_Cert.png" 
-        alt="Modern java multithreading in java using virtual threads certificate!" 
+        alt="certificate!" 
+        id="#?trk=public_profile_see-credential" 
         width="600"
-        id="Modern_Java_Multithreading_In_Java_Using_Virtual_Threads_Certificate?trk=public_profile_see-credential" 
     /> 
 </p>
 
@@ -1238,28 +1292,23 @@ alt="Algorithms fourth edition reading progression!"
 * **Module 12**:
 * **Module 13**:
 
-
-
-
-
-
-
-
 <p 
-align="center">
+align="center"/>
     <img 
-    src="Introduction_To_Algorithms_Caption.png" 
-    alt="introduction to algorithms caption" 
-    style="width:1600px;height:120px;"
+        src="Introduction_To_Algorithms_Caption.png" 
+        alt="Introduction to algorithms caption!" 
+        id="Introduction_To_Algorithms_Caption?trk=public_profile_see-credential"
+        style="width:1600px;height:120px;"
     />
 </p>
 
 <p 
-align="center">
+align="center"/>
     <img 
-    src="MIT_Introduction_To_Algorithms_Course_Description.PNG" 
-    alt="MIT introduction to algorithms course descriptioncaption!" 
-    style="width:690px" 
+        src="MIT_Introduction_To_Algorithms_Course_Description.PNG" 
+        alt="MIT introduction to algorithms course description!" 
+        id="MIT_Introduction_To_Algorithms_Course_Description?trk=public_profile_see-credential"
+        style="width:690px" 
     />
 </p>
 
@@ -1285,7 +1334,8 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 ?trk=public_profile_see-credential 
 -->
 
-<div align="center">
+<div 
+align="center"/>
     Insert certificate here when completed
 </div>
 
@@ -1303,18 +1353,21 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 
 <p 
 align="center">
-    <img src="Data_Structures_And_Algorithms_Specialization_Caption.png"
-    alt="Data structures and algorithms specialization caption" 
-    style="width:1600px;height:120px;"
+    <img 
+        src="Data_Structures_And_Algorithms_Specialization_Caption.png"
+        alt="Data structures and algorithms specialization caption" 
+        id="Data_Structures_And_Algorithms_Specialization_Caption?trk=public_profile_see-credential"
+        style="width:1600px;height:120px;"
     />
 </p> 
 
 <p 
 align="center">
     <img 
-    src="Data_Structures_And_Algorithms_Specialization_Description.PNG" 
-    alt="Data structures and algorithms specialization description!" 
-    style="width:690px" 
+        src="Data_Structures_And_Algorithms_Specialization_Description.PNG" 
+        alt="Data structures and algorithms specialization description!" 
+        id="Data_Structures_And_Algorithms_Specialization_Description?trk=public_profile_see-credential"
+        style="width:690px" 
     />
 </p>
 
@@ -1340,14 +1393,16 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 id="Logo_Combination" 
 align="center">
     <img 
-    src="#" 
-    alt="course intros" 
-    style="width:490px;height:210px;"
+        src="#" 
+        alt="course intros"
+        id="#?trk=public_profile_see-credential" 
+        style="width:490px;height:210px;"
     />
     <img 
-    src="Dummy_Cert.png" 
-    alt="course intros" 
-    style="width:490px;height:310px;"
+        src="Dummy_Cert.png" 
+        alt="course intros"
+        id="#?trk=public_profile_see-credential" 
+        style="width:490px;height:310px;"
     />
 </p>
 
@@ -1357,7 +1412,6 @@ align="center">
 
 - [ ] [Section 01](#) - Add here.
 
-
 - Todo make this to end.
 
 #### Additional stuff.
@@ -1365,7 +1419,6 @@ align="center">
 - [ ] Don't get stuck of the proofs.
 - [ ] [Data Structures and Algorithms Specialization Review]( https://www.youtube.com/watch?v=qcKn3PZT20I
 ), is this worth it.
-
 
 #### The Quizzes and Labs.
 
@@ -1383,25 +1436,26 @@ align="center">
 <!-- 
 <p align="center">
     <img 
-    src="Data_Structures_And_Performance_Specialization_Caption.png" 
-    alt="Data structures and performance specialization caption caption!" 
-    style="width:1600px;height:120px;"
+        src="Data_Structures_And_Performance_Specialization_Caption.png" 
+        alt="Data structures and performance specialization caption caption!" 
+        id="#?trk=public_profile_see-credential"
+        style="width:1600px;height:120px;"
     />
 </p>  -->
 
 <p 
-align="center">
+align="center"/>
     <img 
-    src="Algorithms_Specialization_Description.PNG" 
-    alt="Algorithms Specialization description!" 
-    style="width:690px" 
+        src="Algorithms_Specialization_Description.PNG" 
+        alt="Algorithms Specialization description!" 
+        id="#?trk=public_profile_see-credential"
+        style="width:690px" 
     />
 </p>
 
 <!-- All course material from *Introduction to Algorithms* by **Prof. Srini Devadas** and **Prof. Erik Demaine**. -->
 
-> Add here some story. 🐟 <br><br>
-> ~ *DevelopersCradle*
+> Add here some story. 🐟 <br><br> ~ *DevelopersCradle*
 
 Contains my own with my own visual notes ✍️ with some course material to enforce learning experience.
 
@@ -1420,14 +1474,16 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 id="Logo_Combination" 
 align="center">
     <img 
-    src="#" 
-    alt="course intros" 
-    style="width:490px;height:210px;"
+        src="#" 
+        alt="course intros"
+        id="#?trk=public_profile_see-credential" 
+        style="width:490px;height:210px;"
     />
     <img 
-    src="Dummy_Cert.png" 
-    alt="course intros" 
-    style="width:490px;heqight:310px;"
+        src="Dummy_Cert.png" 
+        alt="course intros"
+        id="#?trk=public_profile_see-credential" 
+        style="width:490px;heqight:310px;"
     />
 </p>
 
@@ -1451,9 +1507,6 @@ align="center">
         * [Quiz 02:](#).
 
 
-
-
-
 - Can take this one [Algorithms Specialization](https://www.coursera.org/specializations/algorithms).
     - Don't get stuck of the proofs, detail heavy.
 
@@ -1471,9 +1524,10 @@ align="center">
 
 <p align="center"/>
     <img 
-    src="Data_Structures_And_Performance_Specialization_Caption.png" 
-    alt="Data structures and performance specialization caption caption!" 
-    style="width:1600px;height:120px;"
+        src="Data_Structures_And_Performance_Specialization_Caption.png" 
+        alt="Data structures and performance specialization caption caption!" 
+        id="Data_Structures_And_Performance_Specialization_Caption?trk=public_profile_see-credential"
+        style="width:1600px;height:120px;"
     />
 </p> 
 
@@ -1482,14 +1536,14 @@ align="center"/>
     <img 
         src="Data_Structures_And_Performance_Course_Specialization_Description.PNG" 
         alt="Data structures and algorithms specialization description!" 
+        id="Data_Structures_And_Performance_Course_Specialization_Description?trk=public_profile_see-credential"
         style="width:690px" 
     />
 </p>
 
 <!-- All course material from *Introduction to Algorithms* by **Prof. Srini Devadas** and **Prof. Erik Demaine**. -->
 
-> Add here some story. 🐟 <br><br>
-> ~ *DevelopersCradle*
+> Add here some story. 🐟 <br><br> ~ *DevelopersCradle*
 
 Contains my own with my own visual notes ✍️ with some course material to enforce learning experience.
 
@@ -1508,28 +1562,29 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 id="Logo_Combination" 
 align="center"/>
     <img 
-    src="#" 
-    alt="course intros" 
-    style="width:490px;height:210px;"
+        src="#" 
+        alt="course intros" 
+        id="#?trk=public_profile_see-credential"
+        style="width:490px;height:210px;"
     />
     <img 
-    src="Dummy_Cert.png" 
-    alt="course intros" 
-    style="width:490px;heqight:310px;"
+        src="Dummy_Cert.png" 
+        alt="course intros" 
+        id="#?trk=public_profile_see-credential"
+        style="width:490px;heqight:310px;"
     />
 </p>
-
 
 **Note: The material provided in this repository is only for helping those who may get stuck at any point of time in the course. It is very advised that no one should just copy the solutions(violation of Honor Code) presented here.**
 
 #### Progress/Curriculum.
 
-- [ ] [Module 01](#): Introduction to the Course.
-- [ ] [Module 02](#): Working with Strings.
-- [ ] [Module 03](#): Efficiency Analysis and Benchmarking.
-- [ ] [Module 04](#): Interfaces, Linked Lists vs. Arrays, and Correctness.
-- [ ] [Module 05](#): Trees! (Including Binary Search Trees and Tries).
-- [ ] [Module 06](#): Hash Maps and Edit Distance.
+- [ ] [Module 01](#) - Introduction to the Course.
+- [ ] [Module 02](#) - Working with Strings.
+- [ ] [Module 03](#) - Efficiency Analysis and Benchmarking.
+- [ ] [Module 04](#) - Interfaces, Linked Lists vs. Arrays, and Correctness.
+- [ ] [Module 05](#) - Trees! (Including Binary Search Trees and Tries).
+- [ ] [Module 06](#) - Hash Maps and Edit Distance.
 
 #### Additional stuff.
 
