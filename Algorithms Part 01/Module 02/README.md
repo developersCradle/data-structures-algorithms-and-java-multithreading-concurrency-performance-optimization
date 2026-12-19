@@ -34,7 +34,7 @@ align="center"/>
 
 <div align="center">
     <img 
-        src="Union_Find_Dynamic_Connectivity.jpg" 
+        src="Union_Find_Dynamic_Connectivity_Intro.jpg" 
         alt="Algorithms, Part I by Princeton University!" 
         width="700px"
     />
@@ -42,7 +42,8 @@ align="center"/>
 
 1. Lest start from the model of problem from **union-find**! 
 
-> [!NOTE]  
+> [!NOTE]
+>  
 > 📝 **Union-Find** is a **data structure** (often paired with simple algorithms for its `union(...)` and `find(..)` operations). 📝
 
 <div 
@@ -209,7 +210,6 @@ align="center"/>
     />
 </div>
 
-
 1. We have the following logic for the `find(...)`. 
     - If the entries are the same, therefore components **are connected**!
         - Example in the slide: `id[6] = 0` and `id[1] = 1`, so `6` and `1` are **not connected**.
@@ -217,19 +217,23 @@ align="center"/>
     - Merges the components containing `p` and `q` by scanning `id[]` and **changing every entry equal** to `id[p]` to `id[q]`.
 3. One difficult in comes, if there are multiple **same fields**!
 
-<div
-align="center"/>
-    <img 
-        src="Different_Operation_On_The_Quick_Find.gif" 
-        alt="Algorithms, Part I by Princeton University!" 
-        width="700px"
-    />
-</div>
-
-
-
-
-- It is simply an arbitrary convention, which one to choose!
+- Lest go thought demo for quick-find:
+    <div
+    align="center"/>
+        <img 
+            src="Different_Operation_On_The_Quick_Find.gif" 
+            alt="Algorithms, Part I by Princeton University!" 
+            width="700px"
+        />
+    </div>
+1. `Union(4,3)` We choose other number, now its **3**, both numbers will be **3**.
+2. `Union(3,8)` We choose other number, now its **8**, both numbers will be **8**.
+3. `Union(6,5)` We choose other number, now its **5**, both numbers will be **5**.
+4. `Union(9,4)` We choose other number, now its **8**, both numbers will be **8**.
+5. `Union(2,1)` We choose other number, now its **1**, both numbers will be **1**.
+6. `Connected(8,9)` They are **already connected**! Will return `true`!
+7. `Connected(5,0)` They are **not connected**! Will return `false`!
+8. `Union(5,0)` We choose other number, now its **0**, both numbers will be **0**. Also connected values will be **0**!
 
 <div 
 align="center"/>
@@ -240,14 +244,52 @@ align="center"/>
     />
 </div>
 
-1.
-2.
-3.
+1. **Constructor**!
+2. **Connected** method to check.
+3. **Union** method, changes the `id[q]`.
 
+- Its good algorithm for now, to proceed with the course:
 
+<div 
+align="center"/>
+    <img 
+        src="Quick_Find_Too_Slow.PNG" 
+        alt="Algorithms, Part I by Princeton University!" 
+        width="700px"
+    />
+</div>
 
+1. It takes for **single operation**, $N$, which is **Linear Time**. Where it is the **number of objects** (elements) in the data structure.
+2. It takes for **single operation**, $O(1)$, which is **Constant Time**.
+3. It takes for **sequence of operation** $N^2$, which is **Quadratic Time** for **Union(...)**.
+    -  This time is **too expensive**!
+        - Since, for **sequence of operations**: $$N \text{ calls} \times N \text{ array accesses per call} = N^2 \text{ array accesses}$$
+
+<div 
+align="center"/>
+    <img 
+        src="Quadratic_Algorithms_Do_Not_Scale.PNG" 
+        alt="Algorithms, Part I by Princeton University!" 
+        width="700px"
+    />
+</div>
+
+1. So faster hardware can't keep up with a quadratic algorithm as problems scale up; you actually need a better algorithm.
 
 # Quick union. ✅
+
+<div 
+align="center"/>
+    <img 
+        src="Union_Find_Quick_Union_Intro.PNG" 
+        alt="Algorithms, Part I by Princeton University!" 
+        width="700px"
+    />
+</div>
+
+
+1. So, the **quick find** was **problematic** for **huge problem**!
+
 
 # Improvements. ✅
 

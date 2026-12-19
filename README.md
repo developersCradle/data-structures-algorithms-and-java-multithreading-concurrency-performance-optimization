@@ -72,7 +72,7 @@ align="center">
     <img 
         src="Algorithms_And_Data_Structures_With_Some_Optimization_Courses_Caption.png"
         id="Algorithms_And_Data_Structures_With_Some_Optimization_Courses_Caption?trk=public_profile_see-credential" 
-        style="width:900px;height:140px;"
+        style="width:900px;height:190px;"
     />
     <text>Attempt to study <b>Data Structures</b>, <b>Optimization</b> and <b>Algorithms</b> related topics!</text>
 </p>
@@ -101,19 +101,18 @@ align="center"/>
         <img
             src="Java_The_Movie_Trailer.jpg"
             alt="Can't get you out of my mind, Java!"
-            id="#?trk=public_profile_see-credential"
+            id="Java_The_Movie_Trailer?trk=public_profile_see-credential"
             style="height: 300px; width: 600px;"
         />
     </a>
     <br>
     <img
-        src="Java.jpg"
-        alt="Be hot like peon with java and get babes!"
-        id="#?trk=public_profile_see-credential"
+        src="Every_Morning_Starts_With_Hot_Things_The_Cofee_And_Java.jpg"
+        alt="Wake up in morning and see hot things. After breakfast cofee, its time to go to work!"
+        id="Every_Morning_Starts_With_Pleasant_Things_The_Cofee_And_Java?trk=public_profile_see-credential"
         style="height: 500px; width: 300px;"
     />
 </p>
-
 
 <p 
 align="center"/>
@@ -158,7 +157,7 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 -->
 
 <p 
-id="Logo_Combination" 
+id="Logo_Combination?trk=public_profile_see-credential" 
 align="center"/>
     <img 
         src="I_Have_Same_Smile_Finish.gif" 
@@ -586,7 +585,7 @@ align="center"/>
 
 All course material from *Java 26: Virtual Threads, Concurrency Masterclass [Hands-On]* by **Vinoth Selvaraj**.
 
->. 🐟 <br><br> ~ DevelopersCradle
+> Add here some story. 🐟 <br><br> ~ *DevelopersCradle*
 
 Contains my own with my own visual notes ✍️ with some course material to enforce learning experience.
 
@@ -661,7 +660,7 @@ align="center"/>
 
 All course material from *Data Structures and Algorithms with Visualizations with Java* by from **Dinesh Varyani**.
 
-> Add here some <br><br> ~ *DevelopersCradle*
+> Add here some story. 🐟 <br><br> ~ *DevelopersCradle*
 
 Contains my own with my own visual notes ✍️ with some course material to enforce learning experience.
 
@@ -774,7 +773,6 @@ todo this desc.
 
 >
 > add here the. 🐟 <br><br>
->
 
 Contains my own with my own visual notes ✍️ with some course material to enforce learning experience.
 
@@ -899,7 +897,7 @@ align="center"/>
 
 All course material from *Data Structures and Algorithms: Deep Dive Using Java* by **Goran Lochert**, **Tim Buchalka** and **Tim Buchalka's Learn Programming Academy**.
 
-> 🐟 <br><br> ~ *DevelopersCradle*
+> Add here some story. 🐟 <br><br> ~ *DevelopersCradle*
 
 Contains my own with my own visual notes ✍️ with some course material to enforce learning experience.
 
@@ -1082,50 +1080,55 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 - Whenever there is new **data structure** learned → Check the cheat sheet, in reflection!
     - [Check the cheat sheet](https://www.bigocheatsheet.com/).
 
-<p 
-align="center"/>
-    <img
-        src="How_I_Got_Good_At_Algorithms_And_Data_Structures_Caption.png"
-        alt="How i got good at algorithms and data structures caption!" 
-        id="How_I_Got_Good_At_Algorithms_And_Data_Structures_Caption" 
-        style="width: 900px; height: 100px"
-    />
-</p>
 
-<p 
-align="center"/>
-    <img 
-    src="How_To_Get_Good_At_l33t_Code_By_Nich_White_Learning_Path_Description.jpg"
-    id="How_To_Get_Good_At_l33t_Code_By_Nich_White_Learning_Path_Description?trk=public_profile_see-credential" 
-    alt="How to get good at l33t code by nich white learning path description!" 
-    style=" width: 400px;"
-    />
-</p>
 
-> [!IMPORTANT]  
->
-> ❗ Comfortable requirements, one can open text editor and write data structure like **Linked List**. ❗
->
 
 <details>
 
 <summary 
-id="Must_Know_Fundementals_For_Algorithms"
-open="true"> <b> Must know fundementals, check here before! </b> </summary>
+    id="Kafka_Progression_Order?trk=public_profile_see-credential"
+    open="true"
+    alt="Kafka progression order here!"
+/> 
+    <b>How to get good at algorithms and data structures!</b> 
+</summary>
 
-<p 
-align="center"/>
+<br>
+
+<p align="center">
+    <img 
+        src="How_To_Get_Good_At_l33t_Code_By_Nich_White_Learning_Path_Description.jpg"
+        id="How_To_Get_Good_At_l33t_Code_By_Nich_White_Learning_Path_Description?trk=public_profile_see-credential" 
+        alt="How to get good at l33t code by nich white learning path description!" 
+        style="width: 400px;"
+    />
+    <br>
+    <b> 📚 Pre-requisitves for solving l33t Code: 📚</b>
     <br>
         <img 
             src="Solving_Leet_Code_Prerequisites.PNG" 
             alt="Solving leet code prerequisites!" 
             id="Solving_Leet_Code_Prerequisites?trk=public_profile_see-credential" 
-            style="width:390px;height:110px;"
+            style="width:290px;height:110px;"
         />
-    <br>
+    
+> [!IMPORTANT]  
+>
+> ❗ Comfortable requirements, one can open text editor and write data structure like **Linked List**. ❗
+>
+
 </p>
 
+<!-- 1. **First** course:
+    - 🎓 Course in Udemy: **Apache Kafka for Beginners - Learn Kafka by Hands-On** 🎓: The [Course](https://www.udemy.com/course/apache-kafka-deep-dive-hands-on-using-javabuilt-in-scripts/)!
+        - ✍🏻 Course in learning diary: **Apache Kafka for Beginners - Learn Kafka by Hands-On** ✍🏻: [Learning Diary](https://github.com/developersCradle/kafka-spring-boot#Apache_Kafka_For_Beginners_Learn_Kafka_By_Hands_On_Caption?trk=public_profile_see-credential)!
+2. **Second** course:
+    - 🎓 Course in Udemy: **Apache Kafka for Developers using Spring Boot LatestEdition** 🎓: The [Course](https://www.udemy.com/course/apache-kafka-for-developers-using-springboot/)!
+        - ✍🏻 Course in learning diary: **Apache Kafka for Developers using Spring Boot LatestEdition** ✍🏻: [Learning Diary](https://github.com/developersCradle/kafka-spring-boot#Apache_Kafka_For_Developers_Using_Spring_Boot_Caption?trk=public_profile_see-credential)! -->
+
 </details>
+
+
 
 <p 
 align="center"/>
@@ -1373,8 +1376,7 @@ align="center">
 
 <!-- All course material from *Introduction to Algorithms* by **Prof. Srini Devadas** and **Prof. Erik Demaine**. -->
 
-> Add here some story. 🐟 <br><br>
-> ~ *DevelopersCradle*
+> Add here some story. 🐟 <br><br> ~ *DevelopersCradle*
 
 Contains my own with my own visual notes ✍️ with some course material to enforce learning experience.
 
@@ -1559,7 +1561,7 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 -->
 
 <p 
-id="Logo_Combination" 
+id="Logo_Combination?trk=public_profile_see-credential" 
 align="center"/>
     <img 
         src="#" 
