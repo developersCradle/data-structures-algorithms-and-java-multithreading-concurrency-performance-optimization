@@ -3,7 +3,7 @@
 We are using following structure:
 
 <p 
-align="center"/>
+align="center">
     <img
         src="Jackson_Quick_Start_JSON_Serialization_With_Java_Made_Easy_Caption.png"
         alt="Jackson quick start json serialization with java made easy caption!"
@@ -69,7 +69,7 @@ align="center">
  -->
 
 <p 
-align="center"/>
+align="center">
     <img 
         src="Algorithms_And_Data_Structures_With_Some_Optimization_Courses_Caption.png"
         id="Algorithms_And_Data_Structures_With_Some_Optimization_Courses_Caption?trk=public_profile_see-credential" 
@@ -78,7 +78,7 @@ align="center"/>
     <text>Attempt to study <b>Data Structures</b>, <b>Optimization</b> and <b>Algorithms</b> related topics!</text>
 </p>
 
-<p align="center"/>
+<p align="center">
    <img 
         src="Java_Monolith_Optimization_Repostiory_Graphic.gif"
         alt="Java monolith optimization repostiory graphic!"
@@ -92,31 +92,29 @@ align="center"/>
     - `git config --global http.postBuffer 524288000`.
     - `git config --global core.longpaths true`.
 
-
 <p 
-align="center"/>
-    <a 
-        href="https://www.youtube.com/watch?v=8jrKl4teAjY"  
-        target="_blank"
-    />
+align="center">
+    <a href="https://www.youtube.com/watch?v=8jrKl4teAjY" target="_blank">
         <img
-            src="Java_The_Movie_Trailer.jpg"
+            src="Java_The_Movie_Trailer.gif"
             alt="Can't get you out of my mind, Java!"
-            id="Java_The_Movie_Trailer?trk=public_profile_see-credential"
-            style="height: 300px; width: 600px;"
-        />
+            height="350"
+            width="600"
+        >
     </a>
     <br>
-    <img
-        src="Every_Morning_Starts_With_Hot_Things_The_Cofee_And_Java.jpg"
-        alt="Wake up in morning and see hot things. After breakfast cofee, its time to go to work!"
-        id="Every_Morning_Starts_With_Pleasant_Things_The_Cofee_And_Java?trk=public_profile_see-credential"
-        style="height: 500px; width: 300px;"
-    />
+    <a href="https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization#Java_The_Movie_Trailer" target="_blank">
+        <img
+            src="Every_Morning_Starts_With_Hot_Things_The_Cofee_And_Java.gif"
+            alt="Wake up in morning and see hot things. After breakfast coffee, it's time to go to work!"
+            height="500"
+            width="300"
+        >
+    </a>
 </p>
 
 <p 
-align="center"/>
+align="center">
     <img 
         src="Java_Multithreading_Concurrency_And_Performance_Optimization_Caption.png" 
         alt="Java multithreading concurrency and performance optimization caption!"
@@ -126,7 +124,7 @@ align="center"/>
 </p>
 
 <p 
-align="center"/>
+align="center">
     <img
         src="Java_Multithreading_Concurrency_And_Performance_Optimization_Description.PNG" 
         alt="Java multithreading concurrency and performance optimization description!"
@@ -159,7 +157,7 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 
 <p 
 id="Logo_Combination?trk=public_profile_see-credential" 
-align="center"/>
+align="center">
     <img 
         src="I_Have_Same_Smile_Finish.gif" 
         alt="course intros" 
@@ -359,7 +357,7 @@ id="Cleaning_Images_Links" open="true"> <b>Cleaning the images with the link and
         * [Some here](#).
 
 <p 
-align="center"/>
+align="center">
     <img 
         src="Multithreading_Comma_Parallel_And_Asynchronous_Coding_In_Modern_Java_Caption.png" 
         alt="Multithreading, parallel and asynchronous coding in modern java caption!" 
@@ -369,7 +367,7 @@ align="center"/>
 </p>
 
 <p 
-align="center"/>
+align="center">
     <img 
         src="Multithreading_Comma_Parallel_And_Asynchronous_Coding_In_Modern_Java_Description.PNG"
         alt="Multithreading, parallel and asynchronous coding in modern java description!" 
@@ -477,7 +475,7 @@ open="true"> <i>Course map for the </i><b> Modern Java Courses!</b> </summary>
 </details>
 
 <p 
-align="center"/>
+align="center">
     <img 
         src="Modern_Java_Multithreading_In_Java_Using_Virtual_Threads_Caption.PNG"
         alt="Modern java multithreading in java using virtual threads caption!" 
@@ -487,7 +485,7 @@ align="center"/>
 </p>
 
 <p 
-align="center"/>
+align="center">
     <img
         src="Modern_Java_Multithreading_In_Java_Using_Virtual_Threads_Description.PNG" 
         alt="Modern java multithreading in java using virtual threads description!"
@@ -515,13 +513,13 @@ We are using [![Java 21](https://img.shields.io/badge/Java%2021-%23ED8B00.svg?lo
 If the content sparked :fire: your interest, please consider buying the course and start learning :book:.
 
 <!-- 
-Linkedin puts this shit front, when clicking from private mode x(. Need to put this to make jump working every case
-?trk=public_profile_see-credential 
+    Linkedin puts this shit front, when clicking from private mode x(. Need to put this to make jump working every case
+    ?trk=public_profile_see-credential 
 -->
 
 <p 
 id="Logo_Combination" 
-align="center"/>
+align="center">
     <img 
         src="Me_At_Front_Of_Polar.png" 
         alt="I had hard time in Polar interview, but was rejected. Now i have masterd the things, which they were asking for! Difficulties makes you stronger!" 
@@ -565,7 +563,7 @@ align="center"/>
         * [Quiz 01: Platform Threads and Virtual Threads](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/tree/main/Modern%20Java%20%20Multithreading%20in%20Java%20using%20Virtual%20Threads/Section%2004#quiz-01-platform-threads-and-virtual-threads-). ✅
 
 <p 
-align="center"/>
+align="center">
     <img 
         src="Java_26_Virtual_Threads_Concurrency_Masterclass_Hands_On_Caption.png"
         alt="Java 26 virtual threads concurrency masterclass hands on caption!" 
@@ -575,7 +573,7 @@ align="center"/>
 </p>
 
 <p 
-align="center"/>
+align="center">
     <img
         src="Java_26_Virtual_Threads_Concurrency_Masterclass_Hands_On_Description.PNG" 
         alt="Java_26_Virtual_Threads_concurrency masterclass hands on description!"
@@ -607,7 +605,7 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 
 <p 
 id="Logo_Combination" 
-align="center"/>
+align="center">
     <img 
         src="Dummy_Cert.png" 
         alt="todo!" 
@@ -640,7 +638,7 @@ align="center"/>
         * [Quiz 00: Platform Threads and Virtual Threads](#).
 
 <p 
-align="center"/>
+align="center">
     <img
         src="Data_Structures_And_Algorithms_With_Visualizations_With_Java_Caption.png" 
         alt="Data_Structures_And_Algorithms_With_Visualizations_With_Java_Caption.png"
@@ -650,7 +648,7 @@ align="center"/>
 </p>
 
 <p 
-align="center"/>
+align="center">
     <img 
         src="Data_Structures_And_Algorithms_With_Visualizations_Description.JPG" 
         alt="Data structures and algorithms with visualizations description!"
@@ -684,7 +682,7 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 
 <p 
 id="Logo_Combination?trk=public_profile_see-credential" 
-align="center"/>
+align="center">
     <img 
         src="add here" 
         alt="change this!" 
@@ -751,7 +749,7 @@ align="center"/>
 - [ ] Add first captions for all the chapters, like `#someThing`, so can be linked.
 
 <p 
-align="center"/>
+align="center">
     <img 
         src="Data_Structures_Easy_To_Advanced_Course_Caption.png" 
         alt="Data structures easy to advanced course caption!" 
@@ -761,7 +759,7 @@ align="center"/>
 </p>
 
 <p 
-align="center"/>
+align="center">
     <img 
         src="Learn_Data_Structures_From_A_Google_Engineer_Description.jpg" 
         alt="Learn data structures from a google engineer description!" 
@@ -792,7 +790,7 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 
 <p 
 id="Logo_Combination?trk=public_profile_see-credential" 
-align="center"/>
+align="center">
     <img 
         src="add here" 
         alt="change this!" 
@@ -877,7 +875,7 @@ align="center"/>
         * [Some here](#).
 
 <p 
-align="center"/>
+align="center">
     <img 
         src="Data_Structures_And_Algorithms_Deep_Dive_Using_Java_Caption.png" 
         alt="Data structures and algorithms deep dive using java caption!"
@@ -887,7 +885,7 @@ align="center"/>
 </p>
 
 <p 
-align="center"/>
+align="center">
     <img 
         src="Data_Structures_And_Algorithms_Deep_Dive_Using_Java_Description.png"
         alt="Data structures and algorithms deep dive using java description!"
@@ -921,7 +919,7 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 
 <p 
 id="Logo_Combination?trk=public_profile_see-credential" 
-align="center"/>
+align="center">
     <img 
         src="add here" 
         alt="change this!" 
@@ -966,7 +964,7 @@ align="center"/>
         * [Some here](#).
 
 <p 
-align="center"/>
+align="center">
     <img 
         src="Java_Data_Structures_And_Algorithms_Plus_LEETCODE_Exercises_Caption.png"
         alt="Java Data Structures And Algorithms Plus LEETCODE Exercises Caption" 
@@ -976,7 +974,7 @@ align="center"/>
 </p>
 
 <p 
-align="center"/>
+align="center">
     <img 
         src="Java_Data_Structures_And_Algorithms_Plus_LEETCODE_Excervice_Description.PNG" 
         alt="Java Data Structures And Algorithms Plus LEETCODE Excervice Description!"
@@ -1009,7 +1007,7 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 ?trk=public_profile_see-credential 
 -->
 
-<div align="center"/>
+<div align="center">
     Insert certificate here when completed
 </div>
 
@@ -1090,7 +1088,7 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
     id="Kafka_Progression_Order?trk=public_profile_see-credential"
     open="true"
     alt="Kafka progression order here!"
-/> 
+> 
     <b>How to get good at algorithms and data structures!</b> 
 </summary>
 
@@ -1130,7 +1128,7 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 
 
 <p 
-align="center"/>
+align="center">
     <img
         src="Algorithms_Part_One_Caption.png"
         alt="Algorithms part one caption!" 
@@ -1140,7 +1138,7 @@ align="center"/>
 </p>
 
 <p 
-align="center"/>
+align="center">
     <img 
         src="Algorithms_Part_01_Description.PNG" 
         alt="Algorithms part 01 description!"
@@ -1173,7 +1171,7 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 
 <p 
 id="Logo_Combination" 
-align="center"/>
+align="center">
     <img 
         src="Algorithms_Shines_In_Halls_Of_Nordea.gif" 
         alt="Algorithms shines in halls of nordea!" 
@@ -1222,7 +1220,7 @@ alt="Algorithms fourth edition reading progression!"
 <br>
 
 <p 
-align="center"/>
+align="center">
     <img
         src="Book_Algorithms.gif"
         alt="Algorithms, 4th Edition book opening!"
@@ -1231,7 +1229,7 @@ align="center"/>
 </p>
 
 <p 
-align="center"/>
+align="center">
     📚 <b>Robert Sedgewick | Kevin Wayne</b> 📚
     <br>
     <a href="https://algs4.cs.princeton.edu/home/" />
@@ -1294,7 +1292,7 @@ align="center"/>
 * **Module 13**:
 
 <p 
-align="center"/>
+align="center">
     <img 
         src="Introduction_To_Algorithms_Caption.png" 
         alt="Introduction to algorithms caption!" 
@@ -1304,7 +1302,7 @@ align="center"/>
 </p>
 
 <p 
-align="center"/>
+align="center">
     <img 
         src="MIT_Introduction_To_Algorithms_Course_Description.PNG" 
         alt="MIT introduction to algorithms course description!" 
@@ -1336,7 +1334,7 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 -->
 
 <div 
-align="center"/>
+align="center">
     Insert certificate here when completed
 </div>
 
@@ -1441,7 +1439,7 @@ align="center"/>
 </p>  -->
 
 <p 
-align="center"/>
+align="center">
     <img 
         src="Algorithms_Specialization_Description.PNG" 
         alt="Algorithms Specialization description!" 
@@ -1520,7 +1518,7 @@ align="center">
 <hr>
 
 <p 
-align="center"/>
+align="center">
     <img 
         src="Data_Structures_And_Performance_Specialization_Caption.png" 
         alt="Data structures and performance specialization caption caption!" 
@@ -1530,7 +1528,7 @@ align="center"/>
 </p> 
 
 <p 
-align="center"/>
+align="center">
     <img 
         src="Data_Structures_And_Performance_Course_Specialization_Description.PNG" 
         alt="Data structures and algorithms specialization description!" 
@@ -1558,7 +1556,7 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 
 <p 
 id="Logo_Combination?trk=public_profile_see-credential" 
-align="center"/>
+align="center">
     <img 
         src="#" 
         alt="course intros" 

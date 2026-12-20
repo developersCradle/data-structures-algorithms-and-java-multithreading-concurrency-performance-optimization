@@ -9,7 +9,7 @@
 # Course Introduction. ✅
 
 <div 
-align="center"/>
+align="center">
     <img 
         src="Intro_Course.PNG" 
         alt="Algorithms, Part I by Princeton University!" 
@@ -21,7 +21,7 @@ align="center"/>
     - Why one needs to study this course?
 
 <div 
-align="center"/>
+align="center">
     <img 
         src="Course_Overview.PNG" 
         alt="Algorithms, Part I by Princeton University!" 
@@ -35,7 +35,7 @@ align="center"/>
 4. **Advanced parts** on the 02!
 
 <div 
-align="center"/>
+align="center">
     <img 
         src="Why_To_Study_Algorithms.PNG" 
         alt="Algorithms, Part I by Princeton University!" 
@@ -46,7 +46,7 @@ align="center"/>
 1. There are multiple fields, which use algorithms!
 
 <div 
-align="center"/>
+align="center">
     <img 
         src="History_Algorithms.PNG" 
         alt="Algorithms, Part I by Princeton University!" 
@@ -57,7 +57,7 @@ align="center"/>
 1. **300 BCE** were first algorithms found!
 
 <div 
-align="center"/>
+align="center">
     <img 
         src="Example_Of_Problem.PNG" 
         alt="Algorithms, Part I by Princeton University!" 
@@ -70,7 +70,7 @@ align="center"/>
         - There is one such algorithm!
 
 <div 
-align="center"/>
+align="center">
     <img 
         src="Give_Me_Stimulus.PNG" 
         alt="Algorithms, Part I by Princeton University!" 
@@ -81,7 +81,7 @@ align="center"/>
 1. Give me more stimulus dear algorithms!
 
 <div 
-align="center"/>
+align="center">
     <img 
         src="Why_To_Study_Algorithms_Third.PNG" 
         alt="Algorithms, Part I by Princeton University!" 
@@ -92,7 +92,7 @@ align="center"/>
 1. Good programmer can make algorithms!
 
 <div 
-align="center"/>
+align="center">
     <img 
         src="Why_To_Study_Algorithms_Third.PNG" 
         alt="Algorithms, Part I by Princeton University!" 
@@ -101,7 +101,7 @@ align="center"/>
 </div>
 
 <div 
-align="center"/>
+align="center">
     <img 
         src="Why_To_Study_Algorithms_Fourth.PNG" 
         alt="Algorithms, Part I by Princeton University!" 
@@ -112,7 +112,7 @@ align="center"/>
 1. Some science models are better to be simulated in **algorithms**!
 
 <div 
-align="center"/>
+align="center">
     <img 
         src="Study_Model.PNG" 
         alt="Algorithms, Part I by Princeton University!" 
@@ -123,7 +123,7 @@ align="center"/>
 1. These dudes, use following structure. Like this, I can use **flipped classroom**!
 
 <div 
-align="center"/>
+align="center">
     <img 
         src="Prerequisites.PNG" 
         alt="Algorithms, Part I by Princeton University!" 
@@ -137,7 +137,7 @@ id="Question_01?trk=public_profile_see-credential"
 open="true"/> <b> Question 01!</b> </summary>
 
 <div 
-align="center"/>
+align="center">
     <img 
         src="Question_01.PNG" 
         alt="Algorithms, Part I by Princeton University!" 
@@ -160,7 +160,7 @@ id="Coding_Exercise_01_Big?trk=public_profile_see-credential"
 open="true"> <b>Coding Exercise 01: Big O: O(n)!</b> </summary>
 
 <div 
-align="center"/>
+align="center">
     <img 
         src="Practice_Programming_Assignment_Hello_World_Exercise.PNG"
         alt="Practice programming assignment hello world exercise!" 

@@ -7,7 +7,7 @@ Union−Find.
 # Overview. ✅
 
 <div 
-align="center"/>
+align="center">
     <img 
         src="Overview_Module_02.PNG" 
         alt="Algorithms, Part I by Princeton University!" 
@@ -22,7 +22,7 @@ align="center"/>
 # Dynamic connectivity. ✅
 
 <div 
-align="center"/>
+align="center">
     <img 
         src="Lecture_Subtext.PNG" 
         alt="Algorithms, Part I by Princeton University!" 
@@ -47,7 +47,7 @@ align="center"/>
 > 📝 **Union-Find** is a **data structure** (often paired with simple algorithms for its `union(...)` and `find(..)` operations). 📝
 
 <div 
-align="center"/>
+align="center">
     <img 
         src="Dynamic_Connections.PNG" 
         alt="Algorithms, Part I by Princeton University!" 
@@ -65,7 +65,7 @@ align="center"/>
 - We need to support large number of operations on the **Union-Find**!
 
 <div 
-align="center"/>
+align="center">
     <img 
         src="Dynamic_Connectivity_Problem.gif" 
         alt="Algorithms, Part I by Princeton University!" 
@@ -84,7 +84,7 @@ align="center"/>
 
 
 <div 
-align="center"/>
+align="center">
     <img 
         src="Connectivity_Example.PNG" 
         alt="Algorithms, Part I by Princeton University!" 
@@ -99,7 +99,7 @@ align="center"/>
             - Find the path!
 
 <div 
-align="center"/>
+align="center">
     <img 
         src="Modelling_Object.PNG" 
         alt="Algorithms, Part I by Princeton University!" 
@@ -111,7 +111,7 @@ align="center"/>
 2. Pragmatically we could just use of indexes to access the elements!
 
 <div 
-align="center"/>
+align="center">
     <img 
         src="Modelling_The_Connections.PNG" 
         alt="Algorithms, Part I by Princeton University!" 
@@ -127,7 +127,7 @@ align="center"/>
     - There `{ 0 }` is **independent component** and **connected components** `{ 2, 3, 6, 7 }`!
 
 <div 
-align="center"/>
+align="center">
     <img 
         src="Implementing_Operations.PNG" 
         alt="Algorithms, Part I by Princeton University!" 
@@ -139,7 +139,7 @@ align="center"/>
 2. We can see now they are in one set!
 
 <div 
-align="center"/>
+align="center">
     <img 
         src="Defining_The_API_For_These_Operations.PNG" 
         alt="Algorithms, Part I by Princeton University!" 
@@ -151,7 +151,7 @@ align="center"/>
     - For these set of rules, we want our algorism be efficient as possible!
 
 <div 
-align="center"/>
+align="center">
     <img 
         src="Client_Example.PNG" 
         alt="Algorithms, Part I by Princeton University!" 
@@ -167,7 +167,7 @@ id="Question_Dynamic_Connectivity?trk=public_profile_see-credential"
 open="true"/> <b>Question: Dynamic Connectivity!</b> </summary>
 
 <div 
-align="center"/>
+align="center">
     <img 
         src="Question_Dynamic_Connectivity.PNG" 
         alt="Algorithms, Part I by Princeton University!" 
@@ -179,12 +179,10 @@ align="center"/>
 
 </details>
 
-
-
 # Quick find. ✅
 
 <div 
-align="center"/>
+align="center">
     <img 
         src="Union_Find_Dynamic_Quick_Find.jpg" 
         alt="Algorithms, Part I by Princeton University!" 
@@ -195,7 +193,7 @@ align="center"/>
 1. Let's go through the **quick find**! This is the first attempt to solve **dynamic connectivity problem**!
 
 <div 
-align="center"/>
+align="center">
     <img 
         src="Quick_Find.PNG" 
         alt="Algorithms, Part I by Princeton University!" 
@@ -209,7 +207,7 @@ align="center"/>
         - Example ` { 0, 5, 6 } `
 
 <div 
-align="center"/>
+align="center">
     <img 
         src="Quick_Find_Second.PNG" 
         alt="Algorithms, Part I by Princeton University!" 
@@ -243,7 +241,7 @@ align="center"/>
 8. `Union(5,0)` We choose other number, now its **0**, both numbers will be **0**. Also connected values will be **0**!
 
 <div 
-align="center"/>
+align="center">
     <img 
         src="Quick_Find_Implementation_Java_Example.PNG" 
         alt="Algorithms, Part I by Princeton University!" 
@@ -258,7 +256,7 @@ align="center"/>
 - Its good algorithm for now, to proceed with the course:
 
 <div 
-align="center"/>
+align="center">
     <img 
         src="Quick_Find_Too_Slow.PNG" 
         alt="Algorithms, Part I by Princeton University!" 
@@ -273,7 +271,7 @@ align="center"/>
         - Since, for **sequence of operations**: $$N \text{ calls} \times N \text{ array accesses per call} = N^2 \text{ array accesses}$$
 
 <div 
-align="center"/>
+align="center">
     <img 
         src="Quadratic_Algorithms_Do_Not_Scale.PNG" 
         alt="Algorithms, Part I by Princeton University!" 
@@ -286,7 +284,7 @@ align="center"/>
 # Quick union. ✅
 
 <div 
-align="center"/>
+align="center">
     <img 
         src="Union_Find_Quick_Union_Intro.PNG" 
         alt="Algorithms, Part I by Princeton University!" 
@@ -297,7 +295,7 @@ align="center"/>
 1. So, the **quick find** was **problematic** for **huge problem**!
 
 <div 
-align="center"/>
+align="center">
     <img 
         src="Quick_Union_Lazy_Approach.PNG" 
         alt="Algorithms, Part I by Princeton University!" 
@@ -316,7 +314,7 @@ id="Question_Quick_Union.PNG?trk=public_profile_see-credential"
 open="true"/> <b> Question: Quick Union!</b> </summary>
 
 <div 
-align="center"/>
+align="center">
     <img 
         src="Question_Quick_Union.PNG" 
         alt="Algorithms, Part I by Princeton University!" 
@@ -329,7 +327,7 @@ Root of **7**: $7 \to \text{id}[7] = 1 \to \text{id}[1] = 9 \to \text{id}[9] = 5
 </details>
 
 <div 
-align="center"/>
+align="center">
     <img 
         src="Quick_Union_Lazy_Approach_Second.PNG" 
         alt="Algorithms, Part I by Princeton University!" 
@@ -341,6 +339,54 @@ align="center"/>
     - Checking will be checking one tree value at the time!
 2. **Union** is easy, we will be setting `p`'s **root** to `q`'s **root**!
     - This is called **quick union**, since to **merge two** tree structures is to changes one value!
+
+<div 
+align="center">
+    <img 
+        src="Quick_Union_Demo.gif" 
+        alt="Algorithms, Part I by Princeton University!" 
+        width="700px"
+    />
+</div>
+
+1. `union(4,3)` We take **root of** **first item** to make it **child of** the **second item**!
+2. `union(3,8)` We take **root of** **first item** to make it **child of** the **second item**!  
+3. `union(6,5)` We take **root of** **first item** to make it **child of** the **second item**!
+4. `union(9,4)` We take **root of** **first item** to make it **child of** the **second item**!
+5. `union(2,1)` We take **root of** **first item** to make it **child of** the **second item**!
+6. `connected(8,9)` We check if **8** and **9** are connected! **True**!
+7. `connected(5,4)` We check if **5** and **4** are connected! **False**!
+8. `union(5,0)` We take **root of** **first item** to make it **child of** the **second item**!
+9. `union(7,2)` We take **root of** **first item** to make it **child of** the **second item**!
+10. `union(6,1)` We take **root of** **first item** to make it **child of** the **second item**!
+11. `union(7,3)` We take **root of** **first item** to make it **child of** the **second item**!
+
+<div 
+align="center">
+    <img 
+        src="Quick_Union_Implementation_Java_Example.PNG" 
+        alt="Algorithms, Part I by Princeton University!" 
+        width="700px"
+    />
+</div>
+
+1. Constructor is the same!
+2. Find the root!
+3. Connected to check!
+4. Union method, changes the roots!
+
+-todo 
+
+<div 
+align="center">
+    <img 
+        src="Quick_Union_Also_Slow.PNG" 
+        alt="Algorithms, Part I by Princeton University!" 
+        width="700px"
+    />
+</div>
+
+
 
 # Improvements. ✅
 
