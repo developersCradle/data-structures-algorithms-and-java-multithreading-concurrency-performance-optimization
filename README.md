@@ -38,7 +38,7 @@ The question comes here!
 - My answer:
 
 <div
-align="center">
+align="center"/>
     <img
     src="Quiz 07/Q1.PNG" 
     width="600"
@@ -68,7 +68,8 @@ align="center">
 	- **Answer:** **D**. here can be the examplaniton!
  -->
 
-<p align="center"/>
+<p 
+align="center"/>
     <img 
         src="Algorithms_And_Data_Structures_With_Some_Optimization_Courses_Caption.png"
         id="Algorithms_And_Data_Structures_With_Some_Optimization_Courses_Caption?trk=public_profile_see-credential" 
@@ -1103,7 +1104,7 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
         style="width: 400px;"
     />
     <br>
-    <b> 📚 Pre-requisitves for solving l33t Code: 📚</b>
+    <b> 📚 Pre-requisitves for solving l33t Code: 📚 </b>
     <br>
         <img 
             src="Solving_Leet_Code_Prerequisites.PNG" 
@@ -1112,20 +1113,18 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
             style="width:290px;height:110px;"
         />
     
-> [!IMPORTANT]  
->
-> ❗ Comfortable requirements, one can open text editor and write data structure like **Linked List**. ❗
->
 
 </p>
 
-<!-- 1. **First** course:
-    - 🎓 Course in Udemy: **Apache Kafka for Beginners - Learn Kafka by Hands-On** 🎓: The [Course](https://www.udemy.com/course/apache-kafka-deep-dive-hands-on-using-javabuilt-in-scripts/)!
-        - ✍🏻 Course in learning diary: **Apache Kafka for Beginners - Learn Kafka by Hands-On** ✍🏻: [Learning Diary](https://github.com/developersCradle/kafka-spring-boot#Apache_Kafka_For_Beginners_Learn_Kafka_By_Hands_On_Caption?trk=public_profile_see-credential)!
-2. **Second** course:
-    - 🎓 Course in Udemy: **Apache Kafka for Developers using Spring Boot LatestEdition** 🎓: The [Course](https://www.udemy.com/course/apache-kafka-for-developers-using-springboot/)!
-        - ✍🏻 Course in learning diary: **Apache Kafka for Developers using Spring Boot LatestEdition** ✍🏻: [Learning Diary](https://github.com/developersCradle/kafka-spring-boot#Apache_Kafka_For_Developers_Using_Spring_Boot_Caption?trk=public_profile_see-credential)! -->
-
+1. **Recommend 01** course:
+    - 🎓 Course in Udemy: **# ** 🎓: The [Course](#)!
+        - ✍🏻 Course in learning diary: **#** ✍🏻: [Learning Diary](#)!
+2. *Recommend 02** course:
+    - 🎓 Course in MIT OpenCourseWare: **#** 🎓: The [Course](#)!
+        - ✍🏻 Course in learning diary: **#** ✍🏻: [Learning Diary](#)!
+3. **Some** course:
+    - 🎓 Course in MIT OpenCourseWare: **#** 🎓: The [Course](#)!
+        - ✍🏻 Course in learning diary: **#** ✍🏻: [Learning Diary](#)!
 </details>
 
 
@@ -1145,7 +1144,7 @@ align="center"/>
     <img 
         src="Algorithms_Part_01_Description.PNG" 
         alt="Algorithms part 01 description!"
-        id="Algorithms_Part_01_Description?trk=public_profile_see-credential"  
+         id="Algorithms_Part_01_Description?trk=public_profile_see-credential"  
         style="width:690px" 
     />
 </p>
@@ -1210,9 +1209,6 @@ align="center"/>
 
 #### Additional stuff.
 
-
-- [ ] Add here.
-
 <details>
 
 <summary
@@ -1225,19 +1221,21 @@ alt="Algorithms fourth edition reading progression!"
 
 <br>
 
-<p align="center">
+<p 
+align="center"/>
     <img
-    src="Book_Algorithms.gif"
-    alt="Algorithms, 4th Edition book opening!"
-    width="200"
+        src="Book_Algorithms.gif"
+        alt="Algorithms, 4th Edition book opening!"
+        width="200"
     />
 </p>
 
-<p align="center">
+<p 
+align="center"/>
     📚 <b>Robert Sedgewick | Kevin Wayne</b> 📚
     <br>
-    <a href="https://algs4.cs.princeton.edu/home/">
-    Algorithms, 4th Edition – Online Book
+    <a href="https://algs4.cs.princeton.edu/home/" />
+        Algorithms, 4th Edition – Online Book
     </a>
 </p>
 
@@ -1374,7 +1372,7 @@ align="center">
     />
 </p>
 
-<!-- All course material from *Introduction to Algorithms* by **Prof. Srini Devadas** and **Prof. Erik Demaine**. -->
+ All course material from *Introduction to Algorithms* by **Michael Levin**, **Daniel M Kane**, **Pavel Pevzner**, **Michael Levin**, **Neil Rhodes** and **Alexander S. Kulikov**!
 
 > Add here some story. 🐟 <br><br> ~ *DevelopersCradle*
 
@@ -1393,7 +1391,7 @@ Linkedin puts this shit front, when clicking from private mode x(. Need to put t
 
 <p 
 id="Logo_Combination" 
-align="center">
+align="center"/>
     <img 
         src="#" 
         alt="course intros"
@@ -1414,11 +1412,8 @@ align="center">
 
 - [ ] [Section 01](#) - Add here.
 
-- Todo make this to end.
-
 #### Additional stuff.
 
-- [ ] Don't get stuck of the proofs.
 - [ ] [Data Structures and Algorithms Specialization Review]( https://www.youtube.com/watch?v=qcKn3PZT20I
 ), is this worth it.
 
@@ -1524,7 +1519,8 @@ align="center">
 
 <hr>
 
-<p align="center"/>
+<p 
+align="center"/>
     <img 
         src="Data_Structures_And_Performance_Specialization_Caption.png" 
         alt="Data structures and performance specialization caption caption!" 

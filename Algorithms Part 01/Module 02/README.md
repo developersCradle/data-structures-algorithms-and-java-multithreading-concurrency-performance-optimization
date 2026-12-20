@@ -161,18 +161,25 @@ align="center"/>
 
 1. Client Program for illustrating Dynamic-connectivity.
 
-# Question 02. ✅
+<details>
+<summary 
+id="Question_Dynamic_Connectivity?trk=public_profile_see-credential"
+open="true"/> <b>Question: Dynamic Connectivity!</b> </summary>
 
 <div 
 align="center"/>
     <img 
-        src="Question_02.PNG" 
+        src="Question_Dynamic_Connectivity.PNG" 
         alt="Algorithms, Part I by Princeton University!" 
         width="700px"
     />
 </div>
 
 1. **3 connected** components as in the formulated groups after the `union` operations!
+
+</details>
+
+
 
 # Quick find. ✅
 
@@ -287,9 +294,53 @@ align="center"/>
     />
 </div>
 
-
 1. So, the **quick find** was **problematic** for **huge problem**!
 
+<div 
+align="center"/>
+    <img 
+        src="Quick_Union_Lazy_Approach.PNG" 
+        alt="Algorithms, Part I by Princeton University!" 
+        width="700px"
+    />
+</div>
+
+1. We can try **Quick-union**!
+    - We avoid work, till when we have to!
+2. We change the view, into this tree structure!
+    - `2.1` Elements have connections!
+
+<details>
+<summary 
+id="Question_Quick_Union.PNG?trk=public_profile_see-credential"
+open="true"/> <b> Question: Quick Union!</b> </summary>
+
+<div 
+align="center"/>
+    <img 
+        src="Question_Quick_Union.PNG" 
+        alt="Algorithms, Part I by Princeton University!" 
+        width="700px" 
+    />
+</div>
+
+1. Root of **3**: $3 \to \text{id}[3] = 5 \to \text{id}[5] = 2 \to \text{id}[2] = 6 \to \text{id}[6] = 6$ (root is **6**)
+Root of **7**: $7 \to \text{id}[7] = 1 \to \text{id}[1] = 9 \to \text{id}[9] = 5 \to \text{id}[5] = 2 \to \text{id}[2] = 6 \to \text{id}[6] = 6$ (root is **6**)
+</details>
+
+<div 
+align="center"/>
+    <img 
+        src="Quick_Union_Lazy_Approach_Second.PNG" 
+        alt="Algorithms, Part I by Princeton University!" 
+        width="700px"
+    />
+</div>
+
+1. **Find** is easy to check, if **two values** are in same tree structure!
+    - Checking will be checking one tree value at the time!
+2. **Union** is easy, we will be setting `p`'s **root** to `q`'s **root**!
+    - This is called **quick union**, since to **merge two** tree structures is to changes one value!
 
 # Improvements. ✅
 

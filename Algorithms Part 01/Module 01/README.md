@@ -131,7 +131,10 @@ align="center"/>
     />
 </div>
 
-# Question 01. ✅
+<details>
+<summary 
+id="Question_01?trk=public_profile_see-credential"
+open="true"/> <b> Question 01!</b> </summary>
 
 <div 
 align="center"/>
@@ -145,6 +148,30 @@ align="center"/>
 
 1. We will cover Dijkstra's algorithm for the shortest path problem in Part II of this course. See slide 2 for a list of topics covered in Part I and Part II.
 
-# Hello, World. ✅
 
-todo
+</details>
+
+
+# Practice programming assignment - Hello, World. ✅
+
+<details>
+<summary 
+id="Coding_Exercise_01_Big?trk=public_profile_see-credential"
+open="true"> <b>Coding Exercise 01: Big O: O(n)!</b> </summary>
+
+<div 
+align="center"/>
+    <img 
+        src="Practice_Programming_Assignment_Hello_World_Exercise.PNG"
+        alt="Practice programming assignment hello world exercise!" 
+        width="500"
+    />
+</div>
+
+1. **Task 01:** Implement [Programming Assignment](https://coursera.cs.princeton.edu/algs4/assignments/hello/specification.php).
+	- **Answer:** Below:
+        ````Java
+        
+        
+        ````
+</details>
