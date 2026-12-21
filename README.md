@@ -98,7 +98,8 @@ align="center">
         <img
             src="Java_The_Movie_Trailer.gif"
             alt="Can't get you out of my mind, Java!"
-            height="350"
+            id="Java_The_Movie_Trailer?trk=public_profile_see-credential"
+            height="300"
             width="600"
         >
     </a>
@@ -107,7 +108,8 @@ align="center">
         <img
             src="Every_Morning_Starts_With_Hot_Things_The_Cofee_And_Java.gif"
             alt="Wake up in morning and see hot things. After breakfast coffee, it's time to go to work!"
-            height="500"
+            id="Every_Morning_Starts_With_Hot_Things_The_Cofee_And_Java?trk=public_profile_see-credential"
+            height="600"
             width="300"
         >
     </a>
@@ -131,7 +133,7 @@ align="center">
         id="Java_Multithreading_Concurrency_And_Performance_Optimization_Description?trk=public_profile_see-credential" 
         style="width: 680px;"
     />
-</p>
+</p> 
 
 All course material from *Java Multithreading, Concurrency & Performance Optimization* by **Michael Pogrebinsky** and **Top Developer Academy LLC**.
 
@@ -1274,7 +1276,11 @@ align="center">
         * [Hello, World](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/tree/main/Algorithms%20Part%2001/Module%2001#hello-world-). ✅
 * **Module 02**:
     * *Question*:
-        * [Question 02 - Dynamic Connectivity](#).
+        * [Question 02 - Dynamic Connectivity](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/tree/main/Algorithms%20Part%2001/Module%2002#Question_Dynamic_Connectivity?trk=public_profile_see-credential).
+        * [Question xx - Quick Union](#).
+        * [Question xx - Dynamic Connectivity](https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization/tree/main/Algorithms%20Part%2001/Module%2002#Question_Dynamic_Connectivity?trk=public_profile_see-credential).
+        
+
     * *Programming Assignment*:
         * [Percolation](#).
     * *Programming Assignment*:

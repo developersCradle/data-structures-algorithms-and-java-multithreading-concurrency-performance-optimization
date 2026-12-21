@@ -30,7 +30,7 @@ align="center">
     />
 </div>
 
-1. Usually we follow, such steps for algorithms! 
+1. Usually we follow, such steps for algorithms to figure out the steps!! 
 
 <div align="center">
     <img 
@@ -184,7 +184,7 @@ align="center">
 <div 
 align="center">
     <img 
-        src="Union_Find_Dynamic_Quick_Find.jpg" 
+        src="Union_Find_Quick_Find_Intro.jpg" 
         alt="Algorithms, Part I by Princeton University!" 
         width="700px"
     />
@@ -375,8 +375,6 @@ align="center">
 3. Connected to check!
 4. Union method, changes the roots!
 
--todo 
-
 <div 
 align="center">
     <img 
@@ -386,8 +384,51 @@ align="center">
     />
 </div>
 
+1. Tree are flat in this!
+2. Find can be expensive, since the **tree grows**
+    - Linking roots **can build tall chains**!
 
+
+<details>
+<summary 
+id="Question_Second_Quick_Union.PNG?trk=public_profile_see-credential"
+open="true"/> <b> Question Second: Quick Union!</b> </summary>
+
+<div 
+align="center">
+    <img 
+        src="Question_Second_Quick_Union.PNG" 
+        alt="Algorithms, Part I by Princeton University!" 
+        width="700px" 
+    />
+</div>
+
+1. See the slide 27!
+
+</details>
 
 # Improvements. ✅
 
+<div 
+align="center">
+    <img 
+        src="Union_Find_Improvements_Intro.PNG" 
+        alt="Algorithms, Part I by Princeton University!" 
+        width="700px"
+    />
+</div>
+
+1. We start to deal with huge data, that previous algorithms does not help to solve!
+
 # Applications. ✅
+
+<div 
+align="center">
+    <img 
+        src="Union_Find_Applications_Intro.PNG" 
+        alt="Algorithms, Part I by Princeton University!" 
+        width="700px"
+    />
+</div>
+
+1. 
