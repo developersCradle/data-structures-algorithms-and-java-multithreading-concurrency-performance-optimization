@@ -99,8 +99,8 @@ align="center">
             src="Java_The_Movie_Trailer.gif"
             alt="Can't get you out of my mind, Java!"
             id="Java_The_Movie_Trailer?trk=public_profile_see-credential"
-            height="300"
-            width="600"
+            height="300px"
+            width="600px"
         >
     </a>
     <br>
@@ -109,8 +109,8 @@ align="center">
             src="Every_Morning_Starts_With_Hot_Things_The_Cofee_And_Java.gif"
             alt="Wake up in morning and see hot things. After breakfast coffee, it's time to go to work!"
             id="Every_Morning_Starts_With_Hot_Things_The_Cofee_And_Java?trk=public_profile_see-credential"
-            height="600"
-            width="300"
+            height="600px"
+            width="300px"
         >
     </a>
 </p>
@@ -1295,6 +1295,10 @@ align="center">
 * **Module 10**:
 * **Module 11**:
 * **Module 12**:
+    * *Programming Assignment*:
+        * [Interview Questions: Hash Tables (ungraded) — Practice Assignment](#).
+
+
 * **Module 13**:
 
 <p 

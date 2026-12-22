@@ -133,8 +133,11 @@ align="center">
 
 <details>
 <summary 
-id="Question_01?trk=public_profile_see-credential"
-open="true"/> <b> Question 01!</b> </summary>
+    alt="Question 01 - course introduction summary!" 
+    id="Question_01?trk=public_profile_see-credential"
+    open="true"> 
+    <b> Question 01 - Course Introduction. </b> 
+</summary>
 
 <div 
 align="center">
@@ -148,16 +151,16 @@ align="center">
 
 1. We will cover Dijkstra's algorithm for the shortest path problem in Part II of this course. See slide 2 for a list of topics covered in Part I and Part II.
 
-
 </details>
-
 
 # Practice programming assignment - Hello, World. ✅
 
+<!-- Practice_Programming_Assignment_Hello_World todo tssekka tämä
+ -->
 <details>
 <summary 
-id="Coding_Exercise_01_Big?trk=public_profile_see-credential"
-open="true"> <b>Coding Exercise 01: Big O: O(n)!</b> </summary>
+id="#?trk=public_profile_see-credential"
+open="true"> <b> Practice programming assignment - Hello, World!</b> </summary>
 
 <div 
 align="center">

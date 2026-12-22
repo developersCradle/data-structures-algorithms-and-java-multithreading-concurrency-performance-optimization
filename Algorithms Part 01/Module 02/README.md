@@ -407,7 +407,7 @@ align="center">
 
 </details>
 
-# Improvements. ✅
+# Quick-Union Improvements. ✅
 
 <div 
 align="center">
@@ -419,6 +419,64 @@ align="center">
 </div>
 
 1. We start to deal with huge data, that previous algorithms does not help to solve!
+
+<div 
+align="center">
+    <img 
+        src="Weighted_Quick_Union.PNG" 
+        alt="Algorithms, Part I by Princeton University!" 
+        width="700px"
+    />
+</div>
+
+<div 
+align="center">
+    <img 
+        src="Example_Of_Trees.PNG" 
+        alt="Algorithms, Part I by Princeton University!" 
+        width="700px"
+    />
+</div>
+
+1. Quick-Union tree has much more **length** from **root to head** of some tree! 
+2. **Weighed algorithm** is tree is distributed much more stable! 
+
+<div 
+align="center">
+    <img 
+        src="Weighted_Quick_Java_Implementation.PNG" 
+        alt="Algorithms, Part I by Princeton University!" 
+        width="700px"
+    />
+</div>
+
+<div 
+align="center">
+    <img 
+        src="Weighted_Quick_Java_Analysis.PNG" 
+        alt="Algorithms, Part I by Princeton University!" 
+        width="700px"
+    />
+</div>
+
+1. We can see that example of $\lg N$
+2. We can see that it can still grow, just very slowly, example below:
+    - $N = 10$: max depth is $3$ ($\lg 10 \approx 3.32$).
+    - $N = 20$: max depth is $4$ ($\lg 20 \approx 4.32$).
+    - $N = 40$: max depth is $5$ ($\lg 40 \approx 5.32$).
+    - $N = 1{,}000{,}000$: max depth is $19$ ($\lg 1{,}000{,}000 \approx 19.93$).
+
+
+    <div 
+    align="center">
+        <img 
+            src="O_Log_N_Example.PNG" 
+            alt="Algorithms, Part I by Princeton University!" 
+            width="600px"
+        />
+    </div>
+        1. We can see the <b>growt</b> of the $\lg N$, thats not huge!
+
 
 # Applications. ✅
 
