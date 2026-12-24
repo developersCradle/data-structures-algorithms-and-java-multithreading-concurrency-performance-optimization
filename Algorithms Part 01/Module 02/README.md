@@ -429,6 +429,27 @@ align="center">
     />
 </div>
 
+1.  When merger, the **smaller tree** gets attached to **bigger tree**.
+
+<div 
+align="center">
+    <img 
+        src="Weighted_Quick_Union_Demo.gif" 
+        alt="Algorithms, Part I by Princeton University!" 
+        width="700px"
+    />
+</div>
+
+1. `union(4, 3)`
+2. `union(3, 8)`
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+
 <div 
 align="center">
     <img 
@@ -450,6 +471,8 @@ align="center">
     />
 </div>
 
+<br>
+
 <div 
 align="center">
     <img 
@@ -466,7 +489,6 @@ align="center">
     - $N = 40$: max depth is $5$ ($\lg 40 \approx 5.32$).
     - $N = 1{,}000{,}000$: max depth is $19$ ($\lg 1{,}000{,}000 \approx 19.93$).
 
-
     <div 
     align="center">
         <img 
@@ -477,6 +499,47 @@ align="center">
     </div>
         1. We can see the <b>growt</b> of the $\lg N$, thats not huge!
 
+3. **Depth**: how many parent links (steps) you must follow to walk from $x$ up to the root of its tree.
+
+<div 
+align="center">
+    <img 
+        src="Weighted_Quick_Java_Analysis_Second.PNG" 
+        alt="Algorithms, Part I by Princeton University!" 
+        width="700px"
+    />
+</div>
+
+<br>
+
+<div 
+align="center">
+    <img 
+        src="Weighted_Quick_Java_Implementation_Third.PNG" 
+        alt="Algorithms, Part I by Princeton University!" 
+        width="700px"
+    />
+</div>
+
+1. We can see those `union` and `connected` are quite scalable! Table below, to refresh:
+    <div align="center">
+        <img 
+            src="N_And_Log_N_Comarison.PNG" 
+            alt="Algorithms, Part I by Princeton University!" 
+            width="600px"
+        />
+    </div>
+2. We can improve this even further! We can use **path compression**!
+
+<div align="center">
+        <img 
+            src="Improvement_Path_Compression.PNG" 
+            alt="Algorithms, Part I by Princeton University!" 
+            width="600px"
+        />
+</div>
+
+1. After finding the root of a node, path compression updates each visited node along that path to point directly to the root
 
 # Applications. ✅
 

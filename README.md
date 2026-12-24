@@ -12,7 +12,7 @@ align="center">
     />
 </p> 
 <p 
-align="center"/>
+alig<n="center">
     <img
         src="Jackson_Quick_Start_JSON_Serialization_With_Java_Made_Easy_Description.png"
         alt="Jackson quick start json serialization with java made easy description!"
@@ -99,8 +99,7 @@ align="center">
             src="Java_The_Movie_Trailer.gif"
             alt="Can't get you out of my mind, Java!"
             id="Java_The_Movie_Trailer?trk=public_profile_see-credential"
-            height="300px"
-            width="600px"
+            style="height: 350px; width: 650px;"
         >
     </a>
     <br>
@@ -109,8 +108,7 @@ align="center">
             src="Every_Morning_Starts_With_Hot_Things_The_Cofee_And_Java.gif"
             alt="Wake up in morning and see hot things. After breakfast coffee, it's time to go to work!"
             id="Every_Morning_Starts_With_Hot_Things_The_Cofee_And_Java?trk=public_profile_see-credential"
-            height="600px"
-            width="300px"
+            style="height: 450px; width: 250px;"
         >
     </a>
 </p>
@@ -385,6 +383,29 @@ All course material from *Multithreading, Parallel & Asynchronous Coding in Mode
 > That moment became a turning point. It pushed me to deeply pursue a course on *Modern Java*, where I strengthened my understanding of streams, functional patterns, and expressive problem-solving techniques. The experience helped me regain confidence and sharpen my ability to apply the right abstractions even in high-pressure situations. 🐟 <br><br>
 > ~ *DevelopersCradle*
 
+
+<details>
+    <summary 
+    id="Task_For_Evitec_Solutions?trk=public_profile_see-credential"
+    open="true"> <i>Task for <b>Evitec Solutions</b>! 
+    </summary>
+
+```Xml
+Write a Java program that finds all unique words in a given text and returns them in alphabetical order. 
+Words should be case-insensitive, and punctuation should be ignored.
+
+Requirements:
+    Implement a method getUniqueWords(String text) that:
+    Takes a String text as input, which may contain words, punctuation, and spaces.
+    Returns a list of unique words (each word should appear only once in the list) in alphabetical order.
+    Ignore case and punctuation when identifying unique words.
+    Use standard Java libraries if needed.
+```
+
+</details>
+
+<br>
+
 Contains my own with my own visual notes ✍️ with some course material to enforce learning experience.
 
 This repository is made with [![IntelliJ IDEA](https://img.shields.io/badge/IntelliJIDEA-000000.svg?logo=intellij-idea&logoColor=white)](#) with [![Eclipse](https://img.shields.io/badge/Eclipse-FE7A16.svg?logo=Eclipse&logoColor=white)](#) hotkeys, therefore it will include configuration files which are related to this IDE this approach will be favored for now. ⚙️
@@ -526,7 +547,7 @@ align="center">
         src="Me_At_Front_Of_Polar.png" 
         alt="I had hard time in Polar interview, but was rejected. Now i have masterd the things, which they were asking for! Difficulties makes you stronger!" 
         id="Me_At_Front_Of_Polar?trk=public_profile_see-credential"
-        style="width:590px;height:440px;"
+        style="width:620px;height:460px;"
     />
     <img 
         src="Modern_Java_Multithreading_In_Java_Using_Virtual_Threads_Certificate.jpg"
