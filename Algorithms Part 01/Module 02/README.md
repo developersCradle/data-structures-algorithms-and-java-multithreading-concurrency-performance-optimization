@@ -429,7 +429,7 @@ align="center">
     />
 </div>
 
-1.  When merger, the **smaller tree** gets attached to **bigger tree**.
+1. When merger, the **smaller tree** gets attached to **bigger tree**.
 
 <div 
 align="center">
@@ -440,15 +440,16 @@ align="center">
     />
 </div>
 
-1. `union(4, 3)`
-2. `union(3, 8)`
-3.
-4.
-5.
-6.
-7.
-8.
-9.
+1. `union(4, 3)`, merging **4** to **3**. Smaller tree gets merged to bigger tree!  
+2. `union(3, 8)`, merging **3** to **8**. Smaller tree gets merged to bigger tree!
+3. `union(6, 5)`, merging **6** to **5**. Smaller tree gets merged to bigger tree!
+4. `union(9, 4)`, merging **9** to **4**. Smaller tree gets merged to bigger tree!
+5. `union(2, 1)`, merging **2** to **1**. Smaller tree gets merged to bigger tree!
+6. `union(5, 0)`, merging **5** to **0**. Smaller tree gets merged to bigger tree!
+7. `union(7, 2)`, merging **7** to **2**. Smaller tree gets merged to bigger tree!
+8. `union(6, 1)`, merging **2** to **1**. They are equal size of trees!
+9. `union(7, 3)`, merging **7** to **3**. Smaller tree gets merged to bigger tree!
+    - Now we have tree, where no come back! todo
 
 <div 
 align="center">
@@ -539,7 +540,44 @@ align="center">
         />
 </div>
 
-1. After finding the root of a node, path compression updates each visited node along that path to point directly to the root
+1. After finding the **root of a node**, path compression updates each visited node along that **path to point** directly to the root
+
+<div align="center">
+        <img 
+            src="Flattening_The_Tree_To_The_Root.gif" 
+            alt="Algorithms, Part I by Princeton University!" 
+            width="600px"
+        />
+</div>
+
+1. Every node points to the root in the path! This brings extra cost to flatten the root up!
+
+<div align="center">
+        <img 
+            src="Path_Compression_Java_Implementation.PNG" 
+            alt="Algorithms, Part I by Princeton University!" 
+            width="600px"
+        />
+</div>
+
+1. One line code, we can **almost** flatten the tree!
+
+<div align="center">
+        <img 
+            src="Analysis_Of_Algorithm.PNG" 
+            alt="Algorithms, Part I by Princeton University!" 
+            width="600px"
+        />
+</div>
+
+1. This was analyzed quite early on!
+    - **WQUPC** (**W**eighted **q**uick-**u**nion and **p**ath **c**ompression)!
+2. Any sequence of $M$ union or find operations on $N$ objects. $c(N + M \lg^* N)$
+
+> [!NOTE]
+>  
+> 📝 For any real-world input size, $\lg^* N \le 5$ (and even less than 5 for any $N < 2^{65536}$). 📝
+
 
 # Applications. ✅
 

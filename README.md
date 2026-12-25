@@ -94,27 +94,6 @@ align="center">
 
 <p 
 align="center">
-    <a href="https://www.youtube.com/watch?v=8jrKl4teAjY" target="_blank">
-        <img
-            src="Java_The_Movie_Trailer.gif"
-            alt="Can't get you out of my mind, Java!"
-            id="Java_The_Movie_Trailer?trk=public_profile_see-credential"
-            style="height: 350px; width: 650px;"
-        >
-    </a>
-    <br>
-    <a href="https://github.com/developersCradle/data-structures-algorithms-and-java-multithreading-concurrency-performance-optimization#Java_The_Movie_Trailer" target="_blank">
-        <img
-            src="Every_Morning_Starts_With_Hot_Things_The_Cofee_And_Java.gif"
-            alt="Wake up in morning and see hot things. After breakfast coffee, it's time to go to work!"
-            id="Every_Morning_Starts_With_Hot_Things_The_Cofee_And_Java?trk=public_profile_see-credential"
-            style="height: 450px; width: 250px;"
-        >
-    </a>
-</p>
-
-<p 
-align="center">
     <img 
         src="Java_Multithreading_Concurrency_And_Performance_Optimization_Caption.png" 
         alt="Java multithreading concurrency and performance optimization caption!"
@@ -1379,8 +1358,6 @@ align="center">
 
 - [ ] Don't get stuck of the proofs.
 
-<hr>
-
 <p 
 align="center">
     <img 
@@ -1453,8 +1430,6 @@ align="center"/>
         * [Coding Exercise 01: Simulate a Basic Unit Testing Framework ~ Putting reflection into action](#)!
     * *Quiz*:
         * [Quiz 02:](#).
-
-<hr>
 
 
 # Algorithms Specialization.
